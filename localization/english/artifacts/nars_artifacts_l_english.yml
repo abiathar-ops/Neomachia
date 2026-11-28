@@ -1,9 +1,9 @@
 ﻿l_english:
  narsil_name:0 "Narsíl"
- narsil_desc:0 "[narsil|E] is an heirloom longsword from antiquity. Shattered long ago and now mended, its sharp mythical edge rallies the $game_concept_selianes$ to your cause."
+ narsil_desc:0 "[narsil|E] is an heirloom longsword from antiquity. Shattered long ago and now mended, its sharp mythical edge rallies the $game_concept_selino$ to your cause."
 
  narsil_shards_name:0 "Shards of Narsíl"
- narsil_shards_desc:0 "These shards are the remains of a once-lauded longsword from antiquity. Passed down among the $game_concept_selianes$, it awaits to be mended into [narsil|E].
+ narsil_shards_desc:0 "These shards are the remains of a once-lauded longsword from antiquity. Passed down among the $game_concept_selino$, it awaits to be mended into [narsil|E]."
 
  artifact_anduril: "Holy Scrolls"
  artifact_narsil_shards: "Shards"
@@ -22,16 +22,16 @@
  aidokyne_name: "Aïdókynē"
  aidokyne_desc: "An opulent crown that belonged to Aristeús, an ancient ruler of the old [narsokratia|E] said to be one of the greatest. Alas, the crown was lost to time and had only recently and inexplicably appeared on [strato|E] hands."
 
- athanaton_name: "Athánaton"
- athanaton_desc: "An antiquate cuirass lacquered in silver, worn by a soldier during the height of the $game_concept_selianes$."
+ athanaton_name: "Machanáei"
+ athanaton_desc: "An antiquate cuirass lacquered in steel, worn by a soldier during the height of the $game_concept_selino$."
 
- wanaktika_name: "Wanaktiká"
+ wanaktika_name: "Einákti"
  wanaktika_desc: "A feather used by [eumelos|E] throughout his lifetime to write passages of his works. After losing a wager, he gifted his writing tool to an ancestor of [alnars|E]."
 
- peithous_perone_name: "Peithoûs Perónē"
+ peithous_perone_name: "Perónē"
  peithous_perone_desc: "Ruby-filled brooch giving the impression of jewelry made from blood. This item was plundered by [ilione|E] during one of her raids."
 
- metidos_daktylios_name: "Mētídos Daktýlios"
+ metidos_daktylios_name: "Daktýlios"
  metidos_daktylios_desc: "A plain band, worn thin, that [stiano|E] is said to have been bestowed to an ancient deceiver."
 
  phokados_hormos_name: "Phōkádos Hórmos"
@@ -40,8 +40,8 @@
  dolos_name: "Dólos"
  dolos_desc: "A narrow blade kept in a sleeve rather than a scabbard. $dolos_name$ is always carried in secret by [strato|E], unbeknownst to his peers."
 
- pelekys_stenalou_name: "Pélekys Stenálou"
- pelekys_stenalou_desc: "An antiquate, ornate bow etched with intricate patterns. Passed down through many $game_concept_selianes$ even before their exile, the origins of this item passed down from [alnars_adj|E] line is unknown."
+ pelekys_stelanou_name: "Pélekys Stelánou"
+ pelekys_stelanou_desc: "A broad, ornate war axe, its head etched with intricate patterns and its haft worn smooth by generations of hands. Passed down through many $game_concept_selino$ even before their exile, how it came into [alnars_possessive|E] line is unknown."
 
  aspis_alnars_name: "Aspís Alnárs"
  aspis_alnars_desc: "The shield [alnars|E] carried at the head of the first [Glossary( 'Misthophóroi', 'MISTHIOS_GLOSS' )]."

@@ -36,7 +36,7 @@ selian_minor_county_effect = {
 	}
 	every_realm_county = {
 		limit = {
-			NOT = { culture = culture:selian }
+			NOT = { culture = { has_cultural_pillar = heritage_nars } }
 		}
 		random = {
 			chance = 25
@@ -60,7 +60,7 @@ selian_moderate_county_effect = {
 	}
 	every_realm_county = {
 		limit = {
-			NOT = { culture = culture:selian }
+			NOT = { culture = { has_cultural_pillar = heritage_nars } }
 		}
 		random = {
 			chance = 50
@@ -84,7 +84,7 @@ selian_major_county_effect = {
 	}
 	every_realm_county = {
 		limit = {
-			NOT = { culture = culture:selian }
+			NOT = { culture = { has_cultural_pillar = heritage_nars } }
 		}
 		random = {
 			chance = 75
@@ -112,7 +112,7 @@ selian_settle_county_effect = {
             # Only target the county if it actually needs a conversion
             OR = {
                 NOT = { faith = root.faith }
-                NOT = { culture = culture:selian }
+                NOT = { culture = { has_cultural_pillar = heritage_nars } }
             }
         }
         
@@ -128,7 +128,7 @@ selian_settle_county_effect = {
         # Convert Culture if needed
         if = {
             limit = {
-                NOT = { culture = culture:selian }
+                NOT = { culture = { has_cultural_pillar = heritage_nars } }
             }
             set_county_culture = culture:selian
         }

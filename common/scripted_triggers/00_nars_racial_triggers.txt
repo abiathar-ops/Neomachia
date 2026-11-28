@@ -1,12 +1,12 @@
 ﻿is_selian = {
-    or = {
+    OR = {
         culture = { has_cultural_pillar = heritage_nars }
-        has_ethnicity = selianes
+        has_ethnicity = selino
     }
 }
 
 is_ethnically_selian = {
-	has_ethnicity = selianes
+	has_ethnicity = selino
 }
 
 is_archaic = {
@@ -18,7 +18,7 @@ is_archaic = {
 
 is_ideal_selian = {
     culture = { has_cultural_pillar = heritage_nars }
-    has_ethnicity = selianes
+    has_ethnicity = selino
     faith = faith:nars_1_faith
 }
 

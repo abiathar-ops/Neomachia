@@ -612,7 +612,7 @@ nars_hegemon.1300 = {
     trigger = {
         has_trait = nars_hegemon
         any_sub_realm_county = {
-            NOT = { culture = culture:selian }
+            NOT = { culture = { has_cultural_pillar = heritage_nars } }
         }
     }
 
@@ -647,7 +647,7 @@ nars_hegemon.1300 = {
         # Find a wrong-culture county to settle
         random_sub_realm_county = {
             limit = {
-                NOT = { culture = culture:selian }
+                NOT = { culture = { has_cultural_pillar = heritage_nars } }
             }
             save_scope_as = settlement_county
         }
@@ -841,7 +841,7 @@ nars_hegemon.1400 = {
         has_trait = nars_hegemon
         # Must have at least one foreign vassal who rules over a county of their own culture
         any_vassal = {
-            NOT = { culture = culture:selian }
+            NOT = { culture = { has_cultural_pillar = heritage_nars } }
             any_held_county = { # FIXED: Valid CK3 syntax for domain
                 culture = prev.culture
             }
@@ -868,7 +868,7 @@ nars_hegemon.1400 = {
         # 1. Grab the primary foreign vassal and their culture/county
         random_vassal = {
             limit = { 
-                NOT = { culture = culture:selian }
+                NOT = { culture = { has_cultural_pillar = heritage_nars } }
                 any_held_county = { # FIXED
                     culture = prev.culture 
                 }
@@ -886,7 +886,7 @@ nars_hegemon.1400 = {
         # 2. Grab up to 2 other foreign vassals (if they exist) to flesh out the event
         random_vassal = {
             limit = { 
-                NOT = { culture = culture:selian }
+                NOT = { culture = { has_cultural_pillar = heritage_nars } }
                 NOT = { this = scope:foreign_vassal_1 }
             }
             save_scope_as = foreign_vassal_2
@@ -929,7 +929,6 @@ nars_hegemon.1400 = {
             }
         }
         scope:unrest_county = {
-            change_county_development = 1 # FIXED: Valid CK3 syntax
 			add_county_modifier = {
 				modifier = county_increased_opinion_modifier
 				years = 25

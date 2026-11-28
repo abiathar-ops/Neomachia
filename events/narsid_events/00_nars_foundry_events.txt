@@ -119,6 +119,7 @@ nars_narsil.9000 = {
 		name = nars_narsil.9000.a
 		flavor = alale_phrase.flavor
 		create_narsil_effect = yes
+		change_spiritual_fulfillment = medium_spiritual_fulfillment_value
 		hidden_effect = {
 			scope:scheme = { end_scheme = yes }
 			scope:narsil_story = { end_story = yes }
@@ -280,6 +281,10 @@ nars_amphora.9000 = {
 		name = nars_amphora.9000.a
 		flavor = nars_amphora.9000.flavor
 		add_trait = lifestyle_pottery
+		if = {
+			limit = { rite = { rite_has_tenet = tenet_nars_artisans } }
+			change_spiritual_fulfillment = minor_spiritual_fulfillment_value
+		}
 		hidden_effect = {
             add_trait_xp = {
                 trait = lifestyle_pottery

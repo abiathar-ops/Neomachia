@@ -55,7 +55,7 @@ is_barony_valid_for_aretaic_school = {
 		HOLDER = $HOLDER$
 	}
 	title_province = {
-        has_special_building_slot = no
+        has_special_district_slot = no
     }
 	is_leased_out = no
 	title_province = {
@@ -68,7 +68,7 @@ is_barony_valid_for_brothel_complex = {
 		HOLDER = $HOLDER$
 	}
 	title_province = {
-        has_special_building_slot = no
+        has_special_district_slot = no
     }
 	is_leased_out = no
 	title_province = {

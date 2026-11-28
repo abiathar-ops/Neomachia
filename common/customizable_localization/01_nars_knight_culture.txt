@@ -1,11 +1,12 @@
-﻿KnightCulture = {
+﻿#CONFLICT - redefines 8 of vanilla's KnightCulture* custom-loc entries by name, so it wins by load order over 00_knight_culture.txt and clashes with any other mod that redefines them. Renamed from 00_knight_culture.txt for 1.21 so vanilla's file still loads and keeps KnightCultureConsonant and the merchant-government variants.
+KnightCulture = {
 	type = character
 	
 	text = {
 		trigger = {
 			culture = { has_cultural_pillar = heritage_nars }
 		}
-		localization_key = knight_nars #CONFLICT
+		localization_key = knight_nars 
 	}
 	text = {
 		trigger = {

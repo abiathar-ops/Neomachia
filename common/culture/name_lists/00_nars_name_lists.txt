@@ -70,7 +70,7 @@
 		"dynn_Messambrianos" "dynn_Messenios" "dynn_Methanaios" "dynn_Metidries" "dynn_Milesios" "dynn_Miletopolites" "dynn_Miltiados" "dynn_Modrenos"
 		"dynn_Moklas" "dynn_Molykreus" "dynn_Morrylios" "dynn_Moskonos" "dynn_Mygdon" "dynn_Mykalessios" "dynn_Mykana" "dynn_Mylaseus"
 		"dynn_Myrleanos" "dynn_Myrrhinousios" "dynn_Myrrhinouttes" "dynn_Mysias" "dynn_Mysos" "dynn_Mystakeus" "dynn_Mytilenaios" "dynn_Nakraseites"
-		"dynn_Naresios" "dynn_Naupaktios" "dynn_Naupheis" "dynn_Naupliadas" "dynn_Nauplias" "dynn_Naxios" "dynn_Nerolenos" "dynn_Nestanios"
+		"dynn_naresios" "dynn_Naupaktios" "dynn_Naupheis" "dynn_Naupliadas" "dynn_Nauplias" "dynn_Naxios" "dynn_Nerolenos" "dynn_Nestanios"
 		"dynn_Nipsaios" "dynn_Nonakries" "dynn_Nymphaidos" "dynn_Oathen" "dynn_Oboulos" "dynn_Odesites" "dynn_Odryses" "dynn_Oethen"
 		"dynn_Oiantheus" "dynn_Oikates" "dynn_Oinaios" "dynn_Oiniadas" "dynn_Oinoaios" "dynn_Oiou" "dynn_Oiseias_hyperthen" "dynn_Olenios"
 		"dynn_Olisseidas" "dynn_Olkiniatas" "dynn_Olympiados" "dynn_Olynthios" "dynn_Omphals" "dynn_Opatos" "dynn_Ophellokleidas" "dynn_Ophieus"
@@ -182,7 +182,7 @@
 		"dynn_Messambrianos" "dynn_Messenios" "dynn_Methanaios" "dynn_Metidries" "dynn_Milesios" "dynn_Miletopolites" "dynn_Miltiados" "dynn_Modrenos"
 		"dynn_Moklas" "dynn_Molykreus" "dynn_Morrylios" "dynn_Moskonos" "dynn_Mygdon" "dynn_Mykalessios" "dynn_Mykana" "dynn_Mylaseus"
 		"dynn_Myrleanos" "dynn_Myrrhinousios" "dynn_Myrrhinouttes" "dynn_Mysias" "dynn_Mysos" "dynn_Mystakeus" "dynn_Mytilenaios" "dynn_Nakraseites"
-		"dynn_Naresios" "dynn_Naupaktios" "dynn_Naupheis" "dynn_Naupliadas" "dynn_Nauplias" "dynn_Naxios" "dynn_Nerolenos" "dynn_Nestanios"
+		"dynn_naresios" "dynn_Naupaktios" "dynn_Naupheis" "dynn_Naupliadas" "dynn_Nauplias" "dynn_Naxios" "dynn_Nerolenos" "dynn_Nestanios"
 		"dynn_Nipsaios" "dynn_Nonakries" "dynn_Nymphaidos" "dynn_Oathen" "dynn_Oboulos" "dynn_Odesites" "dynn_Odryses" "dynn_Oethen"
 		"dynn_Oiantheus" "dynn_Oikates" "dynn_Oinaios" "dynn_Oiniadas" "dynn_Oinoaios" "dynn_Oiou" "dynn_Oiseias_hyperthen" "dynn_Olenios"
 		"dynn_Olisseidas" "dynn_Olkiniatas" "dynn_Olympiados" "dynn_Olynthios" "dynn_Omphals" "dynn_Opatos" "dynn_Ophellokleidas" "dynn_Ophieus"
@@ -471,7 +471,7 @@
 		Thrasoulaos Thrasyboula Thrasyboule Thrasymenes Thrasynon Threpte Thynnon Thyro
 		Thyzotos Tileias Tima Timaia Timakleidas Timandra Timandros Timanor
 		Timarche Timarchis Timasikrates Timasitheos Timasithia Timasithios Timasos Timodike
-		Timoselianes Timokratis Timokreon Timokres Timokrita Timokrite Timola Timomacha
+		Timoselino Timokratis Timokreon Timokres Timokrita Timokrite Timola Timomacha
 		Timomeilos Timonides Timossa Timostrata Timostratis Timostratos Timyllos Tiouchon
 		Tiron Tisandros Titthe Tityrmos Tmoleides Tmolos Tollos Torteas
 		Touchanor Tourannis Trieteris Trocheis Trochis Troias_2 Trouphera Tryphe

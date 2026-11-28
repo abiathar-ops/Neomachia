@@ -210,18 +210,18 @@ create_dolos_effect = {
 	}
 }
 
-create_pelekys_stenalou_effect = {
+create_pelekys_stelanou_effect = {
 	if = {
 		limit = {
 			has_dlc_feature = royal_court
 		}
 		create_artifact = {
-			name = pelekys_stenalou_name
-			description = pelekys_stenalou_desc
-			modifier = artifact_pelekys_stenalou_modifier
-			template = pelekys_stenalou_template
-			type = bow
-			visuals = bow
+			name = pelekys_stelanou_name
+			description = pelekys_stelanou_desc
+			modifier = artifact_pelekys_stelanou_modifier
+			template = pelekys_stelanou_template
+			type = axe
+			visuals = axe
 
 			owner = root
 			wealth = 3000

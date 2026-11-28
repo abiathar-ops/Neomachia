@@ -24,3 +24,9 @@ brothel too op, selian incursion shouldnt change capital, change nars_hegemon ev
 55. Make decision where you pick an unconverted duchy to convert them (doctrine_parameter_enable_selian_duchy_conversion)
 56. Make more illustrious holy artifacts so Selians can make holy site, tenet for adopt holy site need
 57. Artifact graphics
+58. Buff culture tradition
+59. Faith tenet should use the update's new renaming system
+60. Patron Hero decision should have a pop-up like the diplomacy effect from intro
+61. Muster the selianes exiles -> Invite Selino (priority just above knights)
+62. Loc error for all building references ![alt text](image.png) Special building decision doesn't even work so figure out the new mechanics (should be in found a university decision)
+63. Special_building for construction doesn't get replaced by aretaic school. It's advisable to find the alternative from vanilla cases such as great plaza?

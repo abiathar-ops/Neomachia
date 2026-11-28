@@ -1,0 +1,56 @@
+﻿aretaic_school_district = {
+	primary_building = aretaic_school_01
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
+	}
+
+	type = special
+}
+
+brothel_complex_district = {
+	primary_building = brothel_complex_01
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/nars_brothel.dds"
+	}
+
+	type = special
+}
+
+constructing_cranes_district = {
+	primary_building = constructing_cranes_01
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
+	}
+
+	type = special
+}
+
+akropolis_district = {
+	primary_building = akropolis_duchy_01
+
+	background = {
+		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
+	}
+
+	type = duchy_capital
+
+	can_be_replaced = yes
+
+	is_enabled = {
+		scope:holder = { is_selian = yes }
+		can_have_duchy_capital_building_trigger = yes
+	}
+
+	show_disabled = yes
+
+	buildings = { #TBA add buildings to this list as they are added to the mod
+		survey_office_01
+		verderers_hall_01
+		colonization_office_01
+		ducal_chase_01
+		courts_of_commons_01
+	}
+}

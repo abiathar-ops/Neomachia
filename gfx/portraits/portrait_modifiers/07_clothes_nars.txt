@@ -168,7 +168,7 @@
 			}
 		}
 	}
-	polimetis_clothes = {
+	pansofos_clothes = {
 		dna_modifiers = {
 			accessory = {
 				mode = add

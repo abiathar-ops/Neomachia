@@ -1,33 +1,81 @@
 ﻿l_english:
-  tenet_nars_pantheon_name:0 "Unbroken Fate"
+  tenet_nars_pantheon_default_name:0 "Unbroken Fate"
+  tenet_nars_pantheon_timetic_name:0 "Anánkē"
+  tenet_nars_pantheon_name:0 "$tenet_nars_pantheon_default_name$"
+  tenet_nars_pantheon_default_historical_glossary:0 "[Glossary('Unbroken Fate','tenet_nars_pantheon_historical_desc')]"
+  tenet_nars_pantheon_timetic_historical_glossary:0 "[Glossary('Anánkē','tenet_nars_pantheon_historical_desc')]"
+  tenet_nars_pantheon_isotic_historical_glossary:0 "[Glossary('Unbroken Fate','tenet_nars_pantheon_historical_desc')]"
+  tenet_nars_pantheon_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_pantheon_no_actor:0 "Anánkē"
   tenet_nars_pantheon_desc:0 "Religious priests warn in the gods' power but they also remind the populace to not trust in their benevolence.\n\n[Glossary('Kataphronoūntes Isasin Auxēsin Ouk Epischethēsomēn.', 'NARS_1_RITE_GLOSS')]"
 
-  tenet_nars_sanguine_name:0 "Ancient Heritage"
+  tenet_nars_sanguine_default_name:0 "Ancient Heritage"
+  tenet_nars_sanguine_timetic_name:0 "Palaiótēs"
+  tenet_nars_sanguine_name:0 "$tenet_nars_sanguine_default_name$"
+  tenet_nars_sanguine_default_historical_glossary:0 "[Glossary('Ancient Heritage','tenet_nars_sanguine_historical_desc')]"
+  tenet_nars_sanguine_timetic_historical_glossary:0 "[Glossary('Palaiótēs','tenet_nars_sanguine_historical_desc')]"
+  tenet_nars_sanguine_isotic_historical_glossary:0 "[Glossary('Ancient Heritage','tenet_nars_sanguine_historical_desc')]"
+  tenet_nars_sanguine_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_sanguine_no_actor:0 "Palaiótēs"
   tenet_nars_sanguine_desc:0 "Traditions of antiquity, long forgotten by the world, are preserved within our faith.\n\n[Glossary('Kataphronoūntes Isasin Auxēsin Ouk Epischethēsomēn.', 'NARS_1_RITE_GLOSS')]"
 
-  tenet_nars_erudition_name:0 "Divine Wisdom"
+  tenet_nars_erudition_default_name:0 "Divine Wisdom"
+  tenet_nars_erudition_timetic_name:0 "Sophía"
+  tenet_nars_erudition_name:0 "$tenet_nars_erudition_default_name$"
+  tenet_nars_erudition_default_historical_glossary:0 "[Glossary('Divine Wisdom','tenet_nars_erudition_historical_desc')]"
+  tenet_nars_erudition_timetic_historical_glossary:0 "[Glossary('Sophía','tenet_nars_erudition_historical_desc')]"
+  tenet_nars_erudition_isotic_historical_glossary:0 "[Glossary('Divine Wisdom','tenet_nars_erudition_historical_desc')]"
+  tenet_nars_erudition_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_erudition_no_actor:0 "Sophía"
   tenet_nars_erudition_desc:0 "Scholars who spend time in meditation leave with sharpened insight and spiritual understanding.\n\n[Glossary('Kataphronoūntes Isasin Auxēsin Ouk Epischethēsomēn.', 'NARS_1_RITE_GLOSS')]"
 
-  tenet_nars_endgame_name:0 "Restoration"
+  tenet_nars_endgame_default_name:0 "Restoration"
+  tenet_nars_endgame_timetic_name:0 "Katástasis"
+  tenet_nars_endgame_name:0 "$tenet_nars_endgame_default_name$"
+  tenet_nars_endgame_default_historical_glossary:0 "[Glossary('Restoration','tenet_nars_endgame_historical_desc')]"
+  tenet_nars_endgame_timetic_historical_glossary:0 "[Glossary('Katástasis','tenet_nars_endgame_historical_desc')]"
+  tenet_nars_endgame_isotic_historical_glossary:0 "[Glossary('Restoration','tenet_nars_endgame_historical_desc')]"
+  tenet_nars_endgame_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_endgame_no_actor:0 "Katástasis"
   tenet_nars_endgame_desc:0 "The long exile ends, and the lost return to the seat of their ancient dominion, as the cycle always foretold.\n\n[Glossary('Eugéneian áskei, kakías apékhou.', 'NARS_0_RITE_GLOSS')]"
 
-  tenet_nars_artisans_name:0 "Blessed Artisans"
+  tenet_nars_artisans_default_name:0 "Blessed Artisans"
+  tenet_nars_artisans_timetic_name:0 "Dēmiourgía"
+  tenet_nars_artisans_name:0 "$tenet_nars_artisans_default_name$"
+  tenet_nars_artisans_default_historical_glossary:0 "[Glossary('Blessed Artisans','tenet_nars_artisans_historical_desc')]"
+  tenet_nars_artisans_timetic_historical_glossary:0 "[Glossary('Dēmiourgía','tenet_nars_artisans_historical_desc')]"
+  tenet_nars_artisans_isotic_historical_glossary:0 "[Glossary('Blessed Artisans','tenet_nars_artisans_historical_desc')]"
+  tenet_nars_artisans_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_artisans_no_actor:0 "Dēmiourgía"
   tenet_nars_artisans_desc:0 "The hands that shape clay, bronze, and stone do holy work, and a well-made vessel is its own prayer.\n\n[Glossary('Eugéneian áskei, kakías apékhou.', 'NARS_0_RITE_GLOSS')]"
 
-  tenet_nars_warlike_name:0 "Belligerence"
+  tenet_nars_warlike_default_name:0 "Belligerence"
+  tenet_nars_warlike_timetic_name:0 "Vandreía"
+  tenet_nars_warlike_name:0 "$tenet_nars_warlike_default_name$"
+  tenet_nars_warlike_default_historical_glossary:0 "[Glossary('Belligerence','tenet_nars_warlike_historical_desc')]"
+  tenet_nars_warlike_timetic_historical_glossary:0 "[Glossary('Vandreía','tenet_nars_warlike_historical_desc')]"
+  tenet_nars_warlike_isotic_historical_glossary:0 "[Glossary('Belligerence','tenet_nars_warlike_historical_desc')]"
+  tenet_nars_warlike_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_warlike_no_actor:0 "Vandreía"
   tenet_nars_warlike_desc:0 "Discipline forged in youth through drill and hardship makes soldiers worthy of the old glory.\n\n[Glossary('Polemos Pantōn Patēr, Ē Tān Ē Epi Tās.', 'NARS_2_RITE_GLOSS')]"
 
-  tenet_nars_crusade_name:0 "Holy Conquest"
+  tenet_nars_crusade_default_name:0 "Holy Conquest"
+  tenet_nars_crusade_timetic_name:0 "Hieròs Pólemos"
+  tenet_nars_crusade_name:0 "$tenet_nars_crusade_default_name$"
+  tenet_nars_crusade_default_historical_glossary:0 "[Glossary('Holy Conquest','tenet_nars_crusade_historical_desc')]"
+  tenet_nars_crusade_timetic_historical_glossary:0 "[Glossary('Hieròs Pólemos','tenet_nars_crusade_historical_desc')]"
+  tenet_nars_crusade_isotic_historical_glossary:0 "[Glossary('Holy Conquest','tenet_nars_crusade_historical_desc')]"
+  tenet_nars_crusade_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_crusade_no_actor:0 "Hieròs Pólemos"
   tenet_nars_crusade_desc:0 "Through holy conquest, no border or false creed shall withstand our divine truth.\n\n[Glossary('Polemos Pantōn Patēr, Ē Tān Ē Epi Tās.', 'NARS_2_RITE_GLOSS')]"
 
-  tenet_nars_deviance_name:0 "Sacred Courtesans"
+  tenet_nars_deviance_default_name:0 "Sacred Courtesans"
+  tenet_nars_deviance_timetic_name:0 "Hieródouloi"
+  tenet_nars_deviance_name:0 "$tenet_nars_deviance_default_name$"
+  tenet_nars_deviance_default_historical_glossary:0 "[Glossary('Sacred Courtesans','tenet_nars_deviance_historical_desc')]"
+  tenet_nars_deviance_timetic_historical_glossary:0 "[Glossary('Hieródouloi','tenet_nars_deviance_historical_desc')]"
+  tenet_nars_deviance_isotic_historical_glossary:0 "[Glossary('Sacred Courtesans','tenet_nars_deviance_historical_desc')]"
+  tenet_nars_deviance_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
   tenet_nars_deviance_no_actor:0 "Hieródouloi"
   tenet_nars_deviance_desc:0 "Shrouded in taboo, these holy courtesans prove the gods speak clearly through passion.\n\n[Glossary('Polemos Pantōn Patēr, Ē Tān Ē Epi Tās.', 'NARS_2_RITE_GLOSS')]"
 
@@ -46,6 +94,6 @@
 
  doctrine_parameter_enable_produce_amphora:1 "Unlocks the #v $decision_produce_amphora$#! [decision|E]"
  doctrine_parameter_enable_piously_devote:0 "Unlocks the #v $decision_piously_devote$#! [decision|E]"
- doctrine_parameter_enable_selian_duchy_conversion:0 "Unlocks the #V Enforce $game_concept_selianes$#! [decision|E] per #color_green 25#! years"
+ doctrine_parameter_enable_selian_duchy_conversion:0 "Unlocks the #V Enforce $game_concept_selino$#! [decision|E] per #color_green 25#! years"
  narsokratia_must_be_faithfully_restored_global_not:0 "[narsokratia|E] must be faithfully restored"
  doctrine_parameter_enable_patron_hero:0 "Unlocks the #v $decision_patron_hero$#! [decision|E]"

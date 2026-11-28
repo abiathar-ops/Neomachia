@@ -1,0 +1,54 @@
+﻿# Shared helpers for the two schism story cycles.
+
+nars_schism_find_founders_effect = {
+	# Portraits for the two founders of the schism, located by their marker modifiers
+	# the same way selian_diplomacy_entreaty_effect identifies them.
+	# Stored once: CK3 keeps dead characters in variables, so the founders keep showing
+	# after they die, which is the point of a story about them.
+	if = {
+		limit = {
+			any_living_character = { has_character_modifier = eleios_modifier }
+		}
+		random_living_character = {
+			limit = { has_character_modifier = eleios_modifier }
+			save_scope_as = nars_schism_found_eleios
+		}
+		set_variable = { name = nars_schism_eleios value = scope:nars_schism_found_eleios }
+	}
+	if = {
+		limit = {
+			any_living_character = { has_character_modifier = ilione_modifier }
+		}
+		random_living_character = {
+			limit = { has_character_modifier = ilione_modifier }
+			save_scope_as = nars_schism_found_ilione
+		}
+		set_variable = { name = nars_schism_ilione value = scope:nars_schism_found_ilione }
+	}
+}
+
+# Inherited by the successor only if they are a relative AND keep the same rite.
+# Modelled on vanilla's ce1_story_cycle_black_death inheritance.
+nars_schism_inherit_or_end_effect = {
+	story_owner = { save_scope_as = nars_schism_departed }
+	if = {
+		limit = {
+			exists = story_owner.player_heir
+			story_owner.player_heir = {
+				is_close_or_extended_family_of = scope:nars_schism_departed
+				rite = scope:nars_schism_departed.rite
+			}
+		}
+		make_story_owner = story_owner.player_heir
+		story_owner = {
+			send_interface_message = {
+				title = nars_schism_inherited.t
+				desc = nars_schism_inherited.desc
+				left_icon = scope:nars_schism_departed
+			}
+		}
+	}
+	else = {
+		end_story = yes
+	}
+}

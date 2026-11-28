@@ -314,7 +314,7 @@ nars_intro.0001 = {
                     nars_naturalis_set_tier_xp_effect = yes
                     
                     domicile = { 
-                        nars_laamp_camp_setup_effect = yes
+                        domicile ?= { nars_laamp_camp_setup_effect = yes }
                         change_provisions = starting_provisions_value 
                     }
                 }      
@@ -336,7 +336,7 @@ nars_intro.0001 = {
                     create_wanaktika_effect = yes
                     create_anduril_effect = yes
                     create_narsil_shards_effect = yes
-                    create_pelekys_stenalou_effect = yes
+                    create_pelekys_stelanou_effect = yes
                 }
                 trigger_event = { 
                     id = nars_intro.0002
@@ -416,7 +416,7 @@ nars_intro.0001 = {
                     nars_naturalis_set_tier_xp_effect = yes
                     
                     domicile = { 
-                        nars_laamp_camp_setup_effect = yes
+                        domicile ?= { nars_laamp_camp_setup_effect = yes }
                         change_provisions = starting_provisions_value 
                     }
                 }      

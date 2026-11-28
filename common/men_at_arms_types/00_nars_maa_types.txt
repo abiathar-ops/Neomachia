@@ -40,7 +40,7 @@ nars_t1 = {
         wetlands = { damage = -25 toughness = -10 }
     }
 	
-    mercenary_fallback = no
+    fallback_in_hired_troops_if_unlocked = no
     holy_order_fallback = no
     
 	counters = {
@@ -80,7 +80,7 @@ nars_t2 = {
         exists = global_var:mastiges_recruitable
     }
 
-    mercenary_fallback = no
+    fallback_in_hired_troops_if_unlocked = no
     holy_order_fallback = no
 
     damage = 135

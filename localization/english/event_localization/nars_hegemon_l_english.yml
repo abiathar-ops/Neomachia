@@ -1,6 +1,6 @@
 ﻿l_english:
  nars_hegemon.0001.t:0 "Mēdèn Ága, Nikátōr!"
- nars_hegemon.0001.desc: "Today, as a [ROOT.Char.GetTitleAsNameNoTooltip], I pledge myself, my dynasty, and my realm as [narsokratia_possessive|E] inheritors.\n\nNeighbouring rulers in nearby regions will soon realize that they are nothing more than temporary stewards of our future lands. We, the $game_concept_selianes$, are now returned to our [Glossary( 'Hēgemonia', 'HEGEMONIA_GLOSS' )]." 
+ nars_hegemon.0001.desc: "Today, as a [ROOT.Char.GetTitleAsNameNoTooltip], I pledge myself, my dynasty, and my realm as [narsokratia_possessive|E] inheritors.\n\nNeighbouring rulers in nearby regions will soon realize that they are nothing more than temporary stewards of our future lands. We, the $game_concept_selino$, are now returned to our [Glossary( 'Hēgemonia', 'HEGEMONIA_GLOSS' )]." 
  nars_hegemon.0001.a: "The first step; never the last!"
  nars_dynasty_get_scion_tt: "Your [dynasty_members|E] gain the [trait|E] #v [GetTrait('nars_scion').GetName( GetNullCharacter )]#!"
  
@@ -17,7 +17,7 @@
  nars_hegemon.0002.a.flavor: "It is over... for now"
 
  nars_hegemon.1100.t: "$nars_hegemon.0001.t$"
- nars_hegemon.1100.desc:0 "Rhythmic steps in cadence had long announced their arrival long before the unfamiliar band of [Glossary( 'Optímātoî', 'OPTIMATOI_GLOSS' )] reach my close vicinity. A company of $game_concept_selianes$ soldiers, clad in arms that has seen better days, stands before me. Their leader, clearly an experienced veteran, approaches my figure awaiting them. \n\n"We are a company of [Glossary( 'Misthophóroi', 'MISTHIOS_GLOSS' )] looking for a new liege," he declares, his posture somewhat rigid for a man asking for employment on my doorsteps. \"With the right coins, we #emp could#! potentially help you against enemies," [optimatos.GetFirstName] said bluntly.\n\n#flavor "They were the oldest of soldiers, champions who had always remained unvanquished right down to that time. The true and absolute athletes of war." - $Eleios$, On the Band of $Alnars$"
+ nars_hegemon.1100.desc:0 "Rhythmic steps in cadence had long announced their arrival long before the unfamiliar band of [Glossary( 'Optímātoî', 'OPTIMATOI_GLOSS' )] reach my close vicinity. A company of $game_concept_selino$ soldiers, clad in arms that has seen better days, stands before me. Their leader, clearly an experienced veteran, approaches my figure awaiting them. \n\n"We are a company of [Glossary( 'Misthophóroi', 'MISTHIOS_GLOSS' )] looking for a new liege," he declares, his posture somewhat rigid for a man asking for employment on my doorsteps. \"With the right coins, we #emp could#! potentially help you against enemies," [optimatos.GetFirstName] said bluntly.\n\n#flavor "They were the oldest of soldiers, champions who had always remained unvanquished right down to that time. The true and absolute athletes of war." - $Eleios$, On the Band of $Alnars$"
  nars_hegemon.1100.a: "You are quite welcome to join me, [optimatos.GetTitledFirstName]"
  nars_hegemon.1100.a.flavor: "More swords and spears could never hurt!"
  nars_hegemon.1100.b: "My glib tongue #emp surely#! can persuade them."

@@ -122,7 +122,7 @@ nars_naturalis = {
 	genetic_constraint_women = female_beauty_3
 
 	tracks = {
-		polimetis = {
+		pansofos = {
 			20 = {
 				martial = 2
 				learning = 2

@@ -1,0 +1,97 @@
+﻿# Muster the Selino Exiles - fixed-duration story cycle
+# Length and headcount are modelled on vanilla's invite_knights_decision:
+# three circuits, one per four weeks, paid for up front in prestige.
+
+nars_muster_total_waves_value = 3
+nars_muster_wave_interval_weeks_value = 4
+nars_muster_total_weeks_value = 12
+
+# Chance, in percent, that one herald's circuit brings a Selian to court.
+# Never shown to the player; the story cycle displays the weeks remaining.
+# Character scope.
+nars_muster_chance_value = {
+	value = 30
+
+	if = {
+		limit = { highest_held_title_tier >= tier_empire }
+		add = 20
+	}
+	else_if = {
+		limit = { highest_held_title_tier >= tier_kingdom }
+		add = 15
+	}
+	else_if = {
+		limit = { highest_held_title_tier >= tier_duchy }
+		add = 10
+	}
+	else_if = {
+		limit = { highest_held_title_tier >= tier_county }
+		add = 5
+	}
+
+	add = {
+		value = prestige_level
+		multiply = 5
+	}
+
+	min = 10
+	max = 90
+}
+
+nars_muster_pansofos_chance_value = {
+	value = nars_muster_chance_value
+	multiply = 0.3
+	min = 2
+	max = 25
+}
+
+nars_muster_misthios_chance_value = {
+	value = nars_muster_chance_value
+	multiply = 0.1
+	min = 1
+	max = 8
+}
+
+# The same three formulas, reached from the story cycle scope.
+nars_muster_chance_story_value = {
+	value = 30
+
+	if = {
+		limit = { story_owner = { highest_held_title_tier >= tier_empire } }
+		add = 20
+	}
+	else_if = {
+		limit = { story_owner = { highest_held_title_tier >= tier_kingdom } }
+		add = 15
+	}
+	else_if = {
+		limit = { story_owner = { highest_held_title_tier >= tier_duchy } }
+		add = 10
+	}
+	else_if = {
+		limit = { story_owner = { highest_held_title_tier >= tier_county } }
+		add = 5
+	}
+
+	add = {
+		value = story_owner.prestige_level
+		multiply = 5
+	}
+
+	min = 10
+	max = 90
+}
+
+nars_muster_pansofos_chance_story_value = {
+	value = nars_muster_chance_story_value
+	multiply = 0.3
+	min = 2
+	max = 25
+}
+
+nars_muster_misthios_chance_story_value = {
+	value = nars_muster_chance_story_value
+	multiply = 0.1
+	min = 1
+	max = 8
+}

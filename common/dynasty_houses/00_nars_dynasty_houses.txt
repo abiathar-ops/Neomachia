@@ -1,5 +1,5 @@
 ﻿house_naresios = {
-	name = dynn_Naresios
+	name = dynn_naresios
 	dynasty = dynn_naresios
 	motto = dynn_Canossa_motto
 }

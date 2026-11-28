@@ -16,7 +16,7 @@
 	
 	name_list = name_list_nars
 	
-	coa_gfx = { byzantine_group_coa_gfx } #byzantine_group_coa_gfx
+	coa_gfx = { nars_group_coa_gfx } #byzantine_group_coa_gfx
 	building_gfx = { byzantine_building_gfx } 
 	clothing_gfx = { iranian_clothing_gfx mena_clothing_gfx } 
 	unit_gfx = { iranian_unit_gfx } #eastern_unit_gfx 	
@@ -26,6 +26,6 @@
 
 	
 	ethnicities = {
-		10 = selianes #selian_languages
+		10 = selino #selian_languages
 	}
 }

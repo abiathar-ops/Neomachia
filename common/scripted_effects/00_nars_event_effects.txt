@@ -3,3 +3,14 @@
 		modifier = intro_modifier
 	}
 }
+
+# Spiritual Fulfillment outcome of a temple liaison: a blessing under Sacred Courtesans, a sin otherwise.
+nars_sacred_passion_fulfillment_effect = {
+	if = {
+		limit = { rite = { rite_has_tenet = tenet_nars_deviance } }
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_value
+	}
+	else = {
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
+	}
+}

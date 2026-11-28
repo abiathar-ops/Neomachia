@@ -12,7 +12,7 @@
  nars_1_faith_adj:0 "Arkhaiótic"
  nars_1_faith_adherent:0 "Arkhaîos"
  nars_1_faith_adherent_plural:0 "Arkhaîoi"
- nars_1_faith_desc:0 "Made manifest by the monuments of $game_concept_selianes$ antiquity, $nars_1_faith$ holds that what is oldest is truest, and that the truest belongs to the old. The $nars_1_faith_adherent_plural$ regard 'outsiders' as barbaric and are exemplified by their fierce chauvinism."
+ nars_1_faith_desc:0 "Made manifest by the monuments of $game_concept_selino$ antiquity, $nars_1_faith$ holds that what is oldest is truest, and that the truest belongs to the old. The $nars_1_faith_adherent_plural$ regard 'outsiders' as barbaric and are exemplified by their fierce chauvinism."
 
  # Selian rites
  nars_1_rite: "Timés"
@@ -32,7 +32,7 @@
  nars_phokas_name:0 "$game_concept_phokas$"
  nars_phokas_name_possessive:0 "$game_concept_phokas$'"
  nars_enuo_name:0 "$game_concept_enuo$"
- nars_enuo_name_possessive:0 "$game_concept_enuo$'"
+ nars_enuo_name_possessive:0 "$game_concept_enuo$'s"
  nars_stiano_name:0 "$game_concept_stiano$"
  nars_stiano_name_possessive:0 "$game_concept_stiano$'"
 
@@ -41,6 +41,8 @@
  nars_high_god_name_possessive:0 "Narsés'"
  nars_high_god_name_alternate:0 "Phōkás"
  nars_high_god_name_alternate_possessive:0 "Phōkás'"
+ nars_high_god_name_2:0 "$nars_high_god_name$" # alternate form, bound to HighGodName2 / PantheonTerm2
+ nars_high_god_name_3:0 "$nars_high_god_name$" # alternate form, bound to PantheonTerm3
 
  # Devil and evil gods
  nars_devil_name:0 "Alástōr"
@@ -55,7 +57,7 @@
  nars_house_of_worship:0 "temple"
  nars_house_of_worship_plural:0 "temples"
  nars_religious_symbol:0 "owl"
- nars_religious_text:0 "Ondúril"
+ nars_religious_text:0 "$anduril_name$"
  nars_religious_head_title:0 "Prophántēs"
  nars_religious_head_title_name:0 "Hierophántēs"
  nars_devotee_male:0 "Mýstēs"
@@ -103,6 +105,6 @@
  nars_wealth_god_name:0 "$nars_high_god_name_alternate$"
  nars_wealth_god_name_possessive:0 "$nars_high_god_name_alternate_possessive$"
  nars_fertility_god_name:0 "$nars_enuo_name$"
- nars_fertility_god_name_possessive:0 "$nars_enuo_name$'s"
+ nars_fertility_god_name_possessive:0 "$nars_enuo_name_possessive$"
  nars_war_god_name:0 "$nars_enuo_name$"
- nars_war_god_name_possessive:0 "$nars_enuo_name$'s"
+ nars_war_god_name_possessive:0 "$nars_enuo_name_possessive$"

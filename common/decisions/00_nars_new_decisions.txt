@@ -3,20 +3,35 @@
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/nars_decision_akropolis.dds" 
 	}
-	sort_order = 1000
+	sort_order = 5
 	decision_group_type = courtier
 	
 	cost = {
-		prestige = major_prestige_value
+		value = medium_prestige_value
 	}
+
+	cooldown = { years = invite_knights_decision_cooldown_value }
 
 	is_shown = {
 		OR = {
 			is_ai = no
 			max_number_of_knights > 0
 		}
-		is_landed_or_landless_administrative = yes
+		is_landless_adventurer = no 
+		is_landless_merchant = no
+		max_number_of_knights > 0
 		is_selian = yes
+	}
+
+	is_valid = {
+		trigger_if = {
+			limit = {
+				government_has_flag = government_is_nomadic
+			}
+			domicile ?= {
+				has_domicile_building_or_higher = character_warfare_yurt_01
+			}
+		}
 	}
 
 	is_valid_showing_failures_only = {
@@ -27,8 +42,8 @@
 		custom_tooltip = {
 			text = decision_recruit_nars_ongoing
 			NOT = {
-				any_scheme = {
-					type = recruit_nars_scheme
+				any_owned_story = {
+					story_type = story_muster_selino
 				}
 			}
 		}
@@ -41,22 +56,14 @@
 	effect = {
 		custom_tooltip = {
 			text = decision_recruit_nars_start_tt
-			start_scheme = {
-				type = recruit_nars_scheme
-				target_character = root
-			}
+			create_story = story_muster_selino
+			trigger_event = { id = nars_courtiers.0020 }
 			close_view = {
 				view = decisions
 				player = root
 			}
-			random_scheme = {
-				type = recruit_nars_scheme
-				save_scope_as = scheme
-			}
-			save_scope_as = owner
 		}
 	}
-	
 	ai_potential = {
 		base = 0
 		is_selian = yes
@@ -626,6 +633,9 @@ decision_patron_hero = {
 			}
 			add_character_modifier = nars_patron_hero_stelanos
 		}
+
+		# Pop-up confirming the oath, same shape as the intro's diplomacy toast
+		trigger_event = nars_religious.0070
 	}
 
 	ai_check_interval_by_tier = {

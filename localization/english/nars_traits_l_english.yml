@@ -11,12 +11,12 @@
  trait_nars_scion_character_desc: "The pledge for hegemonic restoration [ROOT.GetCharacter.GetFirstNamePossessiveNoTooltip] bloodline has set into the world are etched in the fibers of history."
  descendants_gain_nars_scion: "Your descendants receive the mark of the [GetTrait('nars_scion').GetName( GetNullCharacter )]"
 
- trait_track_polimetis:0 "Metís"
- trait_track_polimetis_desc:0 "\nIt rules itself first; knowledge is its power.\nThrough wisdom, it bends the world to its will."
+ trait_track_pansofos:0 "Metís"
+ trait_track_pansofos_desc:0 "\nIt rules itself first; knowledge is its power.\nThrough wisdom, it bends the world to its will."
 
- nars_naturalis.name: "$game_concept_selianes$"
+ nars_naturalis.name: "$game_concept_selino$"
  nars_naturalis.no_actor: "$game_concept_selian$-Blooded"
- trait_nars_naturalis_desc: "Possessing the $game_concept_selianes$' unnatural boons, [ROOT.GetCharacter.GetFirstNamePossessiveNoTooltip] acuities will sharpen with each higher education level. In addition, by virtue of [ROOT.GetCharacter.GetHerHis] heritage and blood, [ROOT.GetCharacter.GetSheHe] is ageless."
+ trait_nars_naturalis_desc: "Possessing the $game_concept_selino_adj$ unnatural boons, [ROOT.GetCharacter.GetFirstNamePossessiveNoTooltip] acuities will sharpen with each higher education level. In addition, by virtue of [ROOT.GetCharacter.GetHerHis] heritage and blood, [ROOT.GetCharacter.GetSheHe] is ageless."
 
  nars_soter.name: "Sōtēr"
  nars_soter.no_actor: "Savior-Deliverer"

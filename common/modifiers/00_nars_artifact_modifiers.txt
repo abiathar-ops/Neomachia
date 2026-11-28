@@ -82,7 +82,7 @@ artifact_dolos_modifier = {
 	monthly_intrigue_lifestyle_xp_gain_mult = 0.1
 }
 
-artifact_pelekys_stenalou_modifier = {
+artifact_pelekys_stelanou_modifier = {
 	prowess = 10
 	martial = 4
 	knight_effectiveness_mult = 0.2

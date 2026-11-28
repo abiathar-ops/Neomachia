@@ -1,0 +1,128 @@
+﻿story_muster_selino = {
+	visible = yes
+	icon = { reference = "gfx/interface/icons/message_feed/courtier.dds" }
+	background = { reference = "gfx/interface/illustrations/event_scenes/nars_temple.dds" }
+
+	visualization = {
+		custom_string_key = "MUSTER_SELIANES_PRACTICAL_INFORMATION_STRING"
+
+		basic_counter = {
+			variable_name = "muster_weeks_left"
+			tooltip = "MUSTER_SELIANES_COUNTER_TOOLTIP"
+			min = 0
+			max = 12
+			label = "MUSTER_SELIANES_VALUE_LABEL"
+			min_label = "MUSTER_SELIANES_VALUE_MIN_LABEL"
+			max_label = "MUSTER_SELIANES_VALUE_MAX_LABEL"
+		}
+	}
+
+	on_setup = {
+		set_variable = { name = muster_waves_left value = nars_muster_total_waves_value }
+		set_variable = { name = muster_weeks_left value = nars_muster_total_weeks_value }
+		set_variable = { name = muster_answered value = 0 }
+		set_variable = { name = muster_chance value = nars_muster_chance_story_value }
+	}
+
+	effect_group = {
+		weeks = 4
+
+		trigger = {
+			exists = story_owner
+		}
+
+		# One herald's circuit resolves.
+		triggered_effect = {
+			trigger = {
+				var:muster_waves_left > 0
+			}
+			effect = {
+				change_variable = { name = muster_waves_left subtract = 1 }
+				change_variable = { name = muster_weeks_left subtract = nars_muster_wave_interval_weeks_value }
+
+				# Recalculated before every circuit, so the odds follow the
+				# owner's current prestige and title rank.
+				set_variable = { name = muster_chance value = nars_muster_chance_story_value }
+
+				random = {
+					chance = var:muster_chance
+					save_scope_value_as = {
+						name = muster_wave_success
+						value = yes
+					}
+				}
+				random = {
+					chance = nars_muster_pansofos_chance_story_value
+					save_scope_value_as = {
+						name = muster_wave_pansofos
+						value = yes
+					}
+				}
+				random = {
+					chance = nars_muster_misthios_chance_story_value
+					save_scope_value_as = {
+						name = muster_wave_misthios
+						value = yes
+					}
+				}
+
+				if = {
+					limit = { exists = scope:muster_wave_success }
+					change_variable = { name = muster_answered add = 1 }
+				}
+
+				# Everything is resolved in character events so that root is
+				# the owner rather than this story cycle.
+				story_owner = {
+					if = {
+						limit = { exists = scope:muster_wave_success }
+						trigger_event = nars_courtiers.0002
+					}
+					else = {
+						trigger_event = nars_courtiers.0003
+					}
+
+					if = {
+						limit = { exists = scope:muster_wave_pansofos }
+						trigger_event = {
+							id = nars_courtiers.0011
+							days = { 3 9 }
+						}
+					}
+
+					if = {
+						limit = { exists = scope:muster_wave_misthios }
+						trigger_event = {
+							id = nars_hegemon.1100
+							days = { 3 9 }
+						}
+					}
+				}
+			}
+		}
+
+		# The call is spent: the heralds report back.
+		triggered_effect = {
+			trigger = {
+				var:muster_waves_left <= 0
+			}
+			effect = {
+				story_owner = {
+					set_variable = {
+						name = nars_muster_answered
+						value = scope:story.var:muster_answered
+					}
+					trigger_event = nars_courtiers.0022
+				}
+				end_story = yes
+			}
+		}
+	}
+
+	on_owner_death = { end_story = yes }
+
+	on_end = {
+		debug_log = "$decision_recruit_nars$ story cycle ended on:"
+		debug_log_date = yes
+	}
+}

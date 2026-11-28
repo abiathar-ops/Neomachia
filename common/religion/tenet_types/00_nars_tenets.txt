@@ -5,9 +5,24 @@ tenet_nars_endgame = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				desc = tenet_nars_endgame_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_endgame_timetic_name
 			}
-			desc = tenet_nars_endgame_name
+			desc = tenet_nars_endgame_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_endgame_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_endgame_isotic_historical_glossary
+			}
+			desc = tenet_nars_endgame_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_endgame_desc
@@ -54,7 +69,7 @@ tenet_nars_endgame = {
 		ignore_opinion_of_different_faith = yes
 		learning_per_piety_level = 1
 		learning_per_stress_level = 1				# Narses: sanguine
-		development_growth_factor = 0.25			# best of erudition / sanguine
+		prosperity_growth_factor = 0.125			# best of erudition / sanguine
 		domain_tax_mult = 0.25						# Phokas: banking
 	}
 
@@ -73,7 +88,6 @@ tenet_nars_endgame = {
 
 	personal_tenet_parameters = {
 		# Fulfillment from every pillar
-		tenet_pentarchy_development_growth_in_holy_sites
 		tenet_pentarchy_pilgrim_circuit
 		tenet_pentarchy_pilgrim_circuit_companions
 		tenet_pursuit_of_power_war_victory_fulfillment
@@ -86,9 +100,24 @@ tenet_nars_pantheon = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				desc = tenet_nars_pantheon_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_pantheon_timetic_name
 			}
-			desc = tenet_nars_pantheon_name
+			desc = tenet_nars_pantheon_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_pantheon_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_pantheon_isotic_historical_glossary
+			}
+			desc = tenet_nars_pantheon_default_historical_glossary
 		}
 	}
 
@@ -129,7 +158,6 @@ tenet_nars_pantheon = {
 	personal_tenet_parameters = {
 		divine_the_stars_active
 		inspections_unlocked_and_costs_piety
-		building_temples_gives_development
 	}
 }
 
@@ -137,9 +165,24 @@ tenet_nars_erudition = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				desc = tenet_nars_erudition_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_erudition_timetic_name
 			}
-			desc = tenet_nars_erudition_name
+			desc = tenet_nars_erudition_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_erudition_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_erudition_isotic_historical_glossary
+			}
+			desc = tenet_nars_erudition_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_erudition_desc
@@ -158,13 +201,13 @@ tenet_nars_erudition = {
 	}
 
 	character_modifier = {
-		different_faith_county_opinion_mult = -0.2
-		development_growth_factor = 0.2
+		different_faith_popular_opinion_mult = -0.2
+		prosperity_growth_factor = 0.1
 	}
 	parameters = {
 		tenet_original_sin_county_conversion_bonus	# win the holy war, then convert the counties
 		literalism_holy_war_cb_active
-		monastic_schools_allowed_in_every_holding_type
+		next_level_monasteries
 		tenet_pentarchy_holy_site_prosperity		# S3
 		pilgrimage_decision_active					# +S3
 		legalism_reduced_faction_virtues			# S2
@@ -180,7 +223,6 @@ tenet_nars_erudition = {
 	}
 
 	personal_tenet_parameters = {
-		tenet_pentarchy_development_growth_in_holy_sites
 		tenet_pentarchy_pilgrim_circuit
 		tenet_pentarchy_pilgrim_circuit_companions
 	}
@@ -190,9 +232,24 @@ tenet_nars_sanguine = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				desc = tenet_nars_sanguine_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_sanguine_timetic_name
 			}
-			desc = tenet_nars_sanguine_name
+			desc = tenet_nars_sanguine_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_sanguine_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_sanguine_isotic_historical_glossary
+			}
+			desc = tenet_nars_sanguine_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_sanguine_desc
@@ -211,7 +268,7 @@ tenet_nars_sanguine = {
 	}
 
 	parameters = {
-		alexandrian_catechism_catechesis_conversion		# S7 convert...
+		tenet_alexandrian_catechism_catechesis_conversion		# S7 convert...
 		allow_adopt_any_holy_site
 		reincarnation_events_active
 		meditation_mechanics_active					# S1 vent stress
@@ -223,7 +280,7 @@ tenet_nars_sanguine = {
 
 	character_modifier = {
 		cultural_head_fascination_mult = 0.1
-		development_growth_factor = 0.25
+		prosperity_growth_factor = 0.125
 		monthly_learning_lifestyle_xp_gain_mult = 0.2
 		learning_per_stress_level = 2				# S1 stress is fuel
 	}
@@ -245,10 +302,24 @@ tenet_nars_artisans = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-
-				desc = tenet_nars_artisans_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_artisans_timetic_name
 			}
-			desc = tenet_nars_artisans_name
+			desc = tenet_nars_artisans_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_artisans_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_artisans_isotic_historical_glossary
+			}
+			desc = tenet_nars_artisans_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_artisans_desc
@@ -310,9 +381,24 @@ tenet_nars_warlike = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				desc = tenet_nars_warlike_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_warlike_timetic_name
 			}
-			desc = tenet_nars_warlike_name
+			desc = tenet_nars_warlike_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_warlike_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_warlike_isotic_historical_glossary
+			}
+			desc = tenet_nars_warlike_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_warlike_desc
@@ -381,10 +467,24 @@ tenet_nars_crusade = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-
-				desc = tenet_nars_crusade_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_crusade_timetic_name
 			}
-			desc = tenet_nars_crusade_name
+			desc = tenet_nars_crusade_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_crusade_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_crusade_isotic_historical_glossary
+			}
+			desc = tenet_nars_crusade_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_crusade_desc
@@ -439,9 +539,24 @@ tenet_nars_deviance = {
 	name = {
 		first_valid = {
 			triggered_desc = {
-				desc = tenet_nars_deviance_no_actor
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_deviance_timetic_name
 			}
-			desc = tenet_nars_deviance_name
+			desc = tenet_nars_deviance_default_name
+		}
+	}
+
+	historical_glossary = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { this = rite:nars_1_rite }
+				desc = tenet_nars_deviance_timetic_historical_glossary
+			}
+			triggered_desc = {
+				trigger = { this = rite:nars_2_rite }
+				desc = tenet_nars_deviance_isotic_historical_glossary
+			}
+			desc = tenet_nars_deviance_default_historical_glossary
 		}
 	}
 	desc = tenet_nars_deviance_desc

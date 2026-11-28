@@ -15,11 +15,8 @@ tradition_nars_merchant = {
 		}
     }
    parameters = {
-        trade_ports_stationed_maa_bonus = yes
-        trade_ports_give_control_growth = yes
-        next_level_trade_ports = yes
-        coastal_agriculture_building_bonuses = yes
-        maritime_mercantilism_coastal_holdings = yes
+        next_level_port_districts = yes
+        maritime_mercantilism_coastal_districts = yes
         culture_can_raid_over_land_even_if_feudal_no_restrictions = yes
         culture_can_raid_at_sea_even_if_feudal_no_restrictions = yes
         can_travel_along_rivers = yes
@@ -29,6 +26,10 @@ tradition_nars_merchant = {
         coastal_sea_travel_danger = medium_sea_danger_reduction
         movement_speed = 0.2
         diplomatic_range_mult = 0.2
+        # Replaces the trade-port parameters removed in 1.21
+        maritime_tax_mult = 0.1
+        commerce_tax_mult = 0.1
+        port_district_district_build_gold_cost = -0.1
     }
 }
 
@@ -105,17 +106,17 @@ tradition_nars_builder = {
 		}
     }
     parameters = {
-        next_level_w_mills = yes
-        rice_cultivators_can_construct_paddy_fields_in_hills_and_jungle = yes
-        farm_estates_pastures_unlock = yes
-        development_gain_on_building_complete = yes
+        rice_cultivators_next_level_paddy_fields = yes
         renown_from_temple_construction = yes
         landing_house_members_gives_renown = yes
         can_recruit_prisoners_easily = yes
     }
     character_modifier = {
         build_speed = -0.15
-        build_gold_cost = -0.15 # Note: In game code, positive cost usually increases cost. Changed to negative for discount.
+        build_gold_cost = -0.15
+        # Replaces the mill/pasture parameters and development-on-build removed in 1.21
+        prosperity_growth_factor = 0.05
+        agricultural_tax_mult = 0.1 # Note: In game code, positive cost usually increases cost. Changed to negative for discount.
     }
 }
 

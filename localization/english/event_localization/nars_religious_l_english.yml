@@ -39,7 +39,7 @@
  nars_religious.3002.b: "[target.GetSheHe|U] sure knew how to please a [ROOT.Char.GetWomanMan]."
  nars_religious.3002.b.flavor: "It was as sweet as it was fleeting."
 
- nars_religious.3003.t:0 "[deity_zeus_gc|E]' Thunderbolt"
+ nars_religious.3003.t:0 "[narses|E]' Thunderbolt"
  nars_religious.3003.tt:0 "The gods above have smitten [target.GetFirstNameNoTooltip]"
 
  nars_religious.1001.t:0 "Sophían Zélou"
@@ -85,3 +85,10 @@
  nars_religious.3030.b.flavor:0 "Enough to satisfy custom without draining my coffers."
  nars_religious.3030.c:0 "I turn my back on her sermon and keep my coin."
  nars_religious.3030.c.flavor:0 "Words are cheap, and my gold stays where it belongs."
+
+ # --- Patron Hero oath ---
+ nars_patron_hero_chosen.t: "An Ordinance of Old"
+ nars_patron_hero_chosen.desc_alnars: "The writs are witnessed and the oath is spoken: I bind my life to [alnars|E], and will be measured against what he built rather than what he was given.\n\n[GetModifier('nars_patron_hero_alnars').GetDescWithBulletPointEffects]"
+ nars_patron_hero_chosen.desc_eumelos: "The writs are witnessed and the oath is spoken: I bind my life to [eumelos|E], and will keep the roads, the stores and the peace as he kept them.\n\n[GetModifier('nars_patron_hero_eumelos').GetDescWithBulletPointEffects]"
+ nars_patron_hero_chosen.desc_orkheus: "The writs are witnessed and the oath is spoken: I bind my life to [orkheus|E], and will learn what he learned of patience and of quiet work.\n\n[GetModifier('nars_patron_hero_orkheus').GetDescWithBulletPointEffects]"
+ nars_patron_hero_chosen.desc_stelanos: "The writs are witnessed and the oath is spoken: I bind my life to [stelanos|E], and will be found where he was always found, at the front of it.\n\n[GetModifier('nars_patron_hero_stelanos').GetDescWithBulletPointEffects]"

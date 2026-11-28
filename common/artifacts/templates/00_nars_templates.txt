@@ -292,7 +292,7 @@ dolos_template = {
 	unique = yes
 }
 
-pelekys_stenalou_template = {
+pelekys_stelanou_template = {
 	can_equip = {
 		always = yes
 	}

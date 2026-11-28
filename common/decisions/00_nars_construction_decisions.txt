@@ -16,7 +16,7 @@
 		NOT = { exists = global_var:established_aretaic_school }
 		any_held_title = {
 			title_tier = barony
-			title_province = { has_special_building_slot = no }
+			title_province = { has_special_district_slot = no }
 			is_leased_out = no
 		}
 		is_ai = no
@@ -29,7 +29,7 @@
 			text = establish_nars_building_no_barony_tt
 			any_held_title = {
 				title_tier = barony
-				title_province = { has_special_building_slot = no }
+				title_province = { has_special_district_slot = no }
 				is_leased_out = no
 			}
 		}
@@ -93,7 +93,7 @@ pick_aretaic_school_barony = {
 					name = university
 					value = yes
 				}
-				add_special_building = constructing_cranes_01
+				add_special_district = constructing_cranes_district
 			}
 			scope:barony.county = {
 				add_county_modifier = {
@@ -255,7 +255,7 @@ pick_brothel_barony = {
 		}
 		hidden_effect = {
 			scope:barony.title_province = {
-				add_special_building = constructing_cranes_01
+				add_special_district = constructing_cranes_district
 			}
 			scope:barony.county = {
 				add_county_modifier = {

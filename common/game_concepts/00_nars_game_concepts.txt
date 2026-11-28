@@ -1,12 +1,12 @@
 ﻿selians = {
 	parent = culture
 	texture = "gfx/interface/icons/icon_group_of_characters.dds"
-	alias = { selian selianes selianes_adj selians_adj selian_adj}
+	alias = { selian selino selino_adj selians_adj selian_adj}
 }
 
 heroized = {
 	texture = "gfx/interface/icons/icon_group_of_characters.dds"
-	alias = { heroized heroization hero heroes }
+	alias = { heroization hero heroes }
 }
 
 narsokratia = {

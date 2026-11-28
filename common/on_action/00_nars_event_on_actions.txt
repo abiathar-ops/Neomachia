@@ -22,14 +22,6 @@ produce_amphora_scheme_failure = {
 	}
 }
 
-recruit_nars_scheme_success = {
-	random_events = {
-		85 = nars_courtiers.0002 # Toast: 1-2 new Selian courtiers join the court
-		10  = nars_courtiers.0011 # Two Polimêtis candidates become recruitable (paid)
-		5  = nars_hegemon.1100 # Merc captain
-	}
-}
-
 piously_devote_scheme_success = {
     random_events = {
         100 = nars_religious.0001  # Toast: Miniscule piety gain

@@ -18,7 +18,7 @@ nars_construction.0001 = {
                 remove_county_modifier = nars_construction_modifier
                 title_province = {
                     remove_building = constructing_cranes_01
-                    add_special_building = aretaic_school_01
+                    add_special_district = aretaic_school_district
                 }
             }
         }
@@ -48,7 +48,7 @@ nars_construction.0002 = {
                 remove_county_modifier = nars_construction_modifier
                 title_province = {
                     remove_building = constructing_cranes_01
-                    add_special_building = brothel_complex_01
+                    add_special_district = brothel_complex_district
                 }
             }
         }

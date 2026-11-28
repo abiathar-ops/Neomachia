@@ -65,7 +65,7 @@ nars_special_doctrine_2 = {
 
 	county_modifier_scaled = {
 		scale = holy_site_total_artifact_rarity
-		development_growth_factor = 0.01
+		prosperity_growth_factor = 0.005
 		build_speed = -0.01
 	}
 

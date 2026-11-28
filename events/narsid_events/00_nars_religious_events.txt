@@ -95,6 +95,7 @@ nars_religious.0001 = {
             type = event_toast_effect_good
             title = nars_religious.0001.t
             add_piety = medium_piety_gain
+            change_spiritual_fulfillment = minor_spiritual_fulfillment_value
             left_icon = root
         }
     }
@@ -120,6 +121,7 @@ nars_religious.0002 = {
                 trait = lifestyle_mystic
                 value = { 10 20 }
             }
+            change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
             left_icon = root
         }
     }
@@ -145,6 +147,7 @@ nars_religious.0003 = {
                 trait = lifestyle_poet
                 value = { 10 20 }
             }
+            change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
             left_icon = root
         }
     }
@@ -159,6 +162,7 @@ nars_religious.0004 = {
             type = event_toast_effect_good
             title = nars_religious.0004.t
             add_piety = minor_piety_gain
+            change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
             left_icon = root
         }
     }
@@ -178,6 +182,7 @@ nars_religious.0005 = {
             type = event_toast_effect_good
             title = nars_religious.0005.t
             add_learning_skill = { 1 3 }
+            change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
             left_icon = root
         }
     }
@@ -192,6 +197,7 @@ nars_religious.0051 = {
             type = event_toast_effect_bad
             title = nars_religious.0051.t
             remove_short_term_gold = tiny_gold_value
+            change_spiritual_fulfillment = miniscule_spiritual_fulfillment_loss
             left_icon = root
         }
     }
@@ -206,6 +212,7 @@ nars_religious.0052 = {
             type = event_toast_effect_bad
             title = nars_religious.0052.t
             add_prestige = minor_prestige_loss
+            change_spiritual_fulfillment = miniscule_spiritual_fulfillment_loss
             left_icon = root
         }
     }
@@ -220,6 +227,7 @@ nars_religious.0053 = {
             type = event_toast_effect_bad
             title = nars_religious.0053.t
             remove_short_term_gold = minor_gold_value
+            change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
             left_icon = root
         }
     }
@@ -234,6 +242,7 @@ nars_religious.0054 = {
             type = event_toast_effect_bad
             title = nars_religious.0054.t
             add_prestige = medium_prestige_loss
+            change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
             left_icon = root
         }
     }
@@ -273,6 +282,7 @@ nars_religious.2001 = {
         }
 		add_stress = minor_stress_gain
 		add_prestige = minor_prestige_loss
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
 	}
 
     option = {
@@ -282,6 +292,7 @@ nars_religious.2001 = {
 		name = nars_religious.2001.b
 		flavor = nars_religious.2001.flavor
 		add_prestige = medium_prestige_loss
+		change_spiritual_fulfillment = medium_spiritual_fulfillment_loss
 	}
 }
 
@@ -353,6 +364,7 @@ nars_religious.3001 = {
         name = nars_religious.3001.b # begone wench
         flavor = nars_religious.3001.b.flavor
         add_stress = minor_stress_gain
+        change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
     }
 }
 
@@ -386,6 +398,7 @@ nars_religious.3002 = {
         name = nars_religious.3002.a # take her a lover
         flavor = nars_religious.3002.a.flavor
         owner_seduce_outcome_become_lovers_option_effects = yes
+        nars_sacred_passion_fulfillment_effect = yes
         ai_chance = {
             base = 100
         }
@@ -395,6 +408,7 @@ nars_religious.3002 = {
         name = nars_religious.3002.b # one night stand
         flavor = nars_religious.3002.b.flavor
         owner_seduce_outcome_just_sex_effects = yes
+        nars_sacred_passion_fulfillment_effect = yes
         ai_chance = {
             base = 0
             ai_value_modifier = {
@@ -450,6 +464,7 @@ nars_religious.3003 = {
             modifier = nars_temple_fornicator_modifier
             years = 2
         }
+        change_spiritual_fulfillment = medium_spiritual_fulfillment_loss
 
         remove_variable = smitten_oracle
     }
@@ -523,6 +538,7 @@ nars_religious.1001 = {
                 add_trait = lifestyle_poet
             }
         }
+        change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
         add_internal_flag = special
     }
     
@@ -534,6 +550,7 @@ nars_religious.1001 = {
             is_adult = yes
         }
         add_diplomacy_lifestyle_xp = 250
+        change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
         random = {
             chance = 45
             add_diplomacy_skill = 1
@@ -615,6 +632,7 @@ nars_religious.1002 = {
                 add_trait = lifestyle_mystic
             }
         }
+        change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
         add_internal_flag = special
     }
     
@@ -626,6 +644,7 @@ nars_religious.1002 = {
             is_adult = yes
         }
         add_learning_lifestyle_xp = 250
+        change_spiritual_fulfillment = miniscule_spiritual_fulfillment_value
         random = {
             chance = 45
             add_learning_skill = 1
@@ -671,6 +690,7 @@ nars_religious.1003 = {
         else = {
             add_piety = medium_piety_gain
         }
+        change_spiritual_fulfillment = medium_spiritual_fulfillment_value
     }
 }
 
@@ -737,6 +757,7 @@ nars_religious.3010 = {
         flavor = nars_religious.3010.a.flavor
         remove_short_term_gold = medium_gold_value
         add_piety = minor_piety_gain
+        change_spiritual_fulfillment = minor_spiritual_fulfillment_value
     }
 
     # Frame innocent passerby
@@ -767,6 +788,7 @@ nars_religious.3010 = {
 				}
 				custom_tooltip = haao_lie_success_tt
 				add_intrigue_lifestyle_xp = 250
+				change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
 			}
 			50 = {
 				modifier = {
@@ -779,6 +801,7 @@ nars_religious.3010 = {
 				}
 				custom_tooltip = haao_lie_failure_tt
 				add_piety = major_piety_loss
+				change_spiritual_fulfillment = medium_spiritual_fulfillment_loss
 				remove_short_term_gold = medium_gold_value
 			}
 		}
@@ -836,6 +859,7 @@ nars_religious.3020 = {
 		
         add_piety = minor_piety_gain
 		add_stress = minor_stress_gain
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_value
 
         random = {
 			chance = 15
@@ -856,6 +880,7 @@ nars_religious.3020 = {
 		flavor = nars_religious.3020.b.flavor
 		
 		add_piety = major_piety_loss
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
 		
 		stress_impact = {
 			zealous = medium_stress_impact_gain
@@ -922,6 +947,7 @@ nars_religious.3030 = {
 		
 		remove_short_term_gold = major_gold_value
 		add_piety = medium_piety_gain
+		change_spiritual_fulfillment = medium_spiritual_fulfillment_value
 		
         random = {
             chance = 15
@@ -943,6 +969,7 @@ nars_religious.3030 = {
 		
 		remove_short_term_gold = minor_gold_value
 		add_piety = minor_piety_gain
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_value
 		
 		stress_impact = {
 			greedy = minor_stress_impact_gain
@@ -954,6 +981,7 @@ nars_religious.3030 = {
 		flavor = nars_religious.3030.c.flavor
 		
 		add_piety = minor_piety_loss
+		change_spiritual_fulfillment = minor_spiritual_fulfillment_loss
 		
 		stress_impact = {
 			greedy = minor_stress_impact_loss
@@ -968,4 +996,36 @@ nars_religious.3030 = {
 			silent_disappearance_effect = yes
 		}
 	}
+}
+
+# Patron Hero chosen - one toast for all four heroes, branched in localization
+nars_religious.0070 = {
+    hidden = yes
+
+    immediate = {
+        play_sound_effect = "event:/DLC/EP3/SFX/Stingers/Scheme_Rework/ep3_mx_sting_schemerework_positive"
+
+        send_interface_message = {
+            type = event_toast_effect_good
+            title = nars_patron_hero_chosen.t
+            desc = {
+                first_valid = {
+                    triggered_desc = {
+                        trigger = { has_character_modifier = nars_patron_hero_alnars }
+                        desc = nars_patron_hero_chosen.desc_alnars
+                    }
+                    triggered_desc = {
+                        trigger = { has_character_modifier = nars_patron_hero_eumelos }
+                        desc = nars_patron_hero_chosen.desc_eumelos
+                    }
+                    triggered_desc = {
+                        trigger = { has_character_modifier = nars_patron_hero_orkheus }
+                        desc = nars_patron_hero_chosen.desc_orkheus
+                    }
+                    desc = nars_patron_hero_chosen.desc_stelanos
+                }
+            }
+            left_icon = root
+        }
+    }
 }

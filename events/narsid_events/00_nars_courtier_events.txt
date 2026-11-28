@@ -1,162 +1,5 @@
 ﻿namespace = nars_courtiers
 
-#Standard Selian
-nars_courtiers.0001 = {
-	hidden = yes
-
-	trigger = {
-		exists = var:number_of_invite_selian_countdown
-	}
-
-	immediate = {
-		save_temporary_scope_as = host
-
-		# Build a list of one province per duchy in the realm
-		every_realm_province = {
-			if = {
-				limit = {
-					save_temporary_scope_as = potential_province
-					NOT = {
-						any_in_list = {
-							list = pool_provinces
-							county.duchy = scope:potential_province.county.duchy
-						}
-					}
-				}
-				add_to_temporary_list = pool_provinces
-			}
-		}
-
-		# Gather Selian pool characters with suitable prowess
-		every_in_list = {
-			list = pool_provinces
-			save_temporary_scope_as = pool_province
-
-			every_pool_character = {
-				province = scope:pool_province
-				limit = {
-					culture = { has_cultural_pillar = heritage_nars }
-					guest_knight_candidate_trigger = { HOST = root }
-				}
-				add_to_temporary_list = potential_nars_courtiers
-			}
-		}
-
-		# Pick the best candidate (weighted by how far above minimum prowess they are)
-		random_in_list = {
-			list = potential_nars_courtiers
-			limit = { is_alive = yes }
-			weight = {
-				base = 1
-				modifier = {
-					add = {
-						value = prowess
-						subtract = 15
-						multiply = 5
-					}
-				}
-				modifier = {
-					add = {
-						value = learning
-						subtract = 15
-						multiply = 5
-					}
-				}
-			}
-			save_scope_as = selian_courtier
-		}
-
-		# If no suitable pool character exists, create a fresh Selian warrior
-		if = {
-			limit = { NOT = { exists = scope:selian_courtier } }
-			create_character = {
-				location = root.capital_province
-				culture = culture:selian
-				faith = root.faith
-				rite = root.rite
-				random_traits_list = {
-                    count = 2
-                    diligent = {}
-                    impatient = {}
-                    greedy = {}
-                    temperate = {}
-                    ambitious = {}
-                    just = {}
-                    stubborn = {}
-                }
-                random_traits_list = {
-                    count = 1
-                    wrathful = {}
-                    calm = {}
-                    lustful = {}
-                    arrogant = {}
-                    chaste = {}
-                    humble = {}
-                }
-				random_traits_list = {
-					count = 1
-					education_martial_2 = {}
-					education_martial_3 = {}
-					education_martial_4 = {}
-					education_learning_2 = {}
-					education_learning_3 = {}
-					education_learning_4 = {}
-					education_stewardship_2 = {}
-					education_stewardship_3 = {}
-					education_stewardship_4 = {}
-				}
-				random_traits_list = {
-					count = { 0 1 }
-					lifestyle_blademaster = {}
-					lifestyle_herbalist = {}
-					scholar = {}
-					lifestyle_poet = {}
-				}
-				learning = { 10 25 }
-				intrigue = { 10 25 }
-				stewardship = { 10 25 }
-				diplomacy = { 10 25 }
-				martial = { 10 25 }
-				prowess = { 15 30 }
-				gender_female_chance = 50
-				save_scope_as = selian_courtier
-				after_creation = {
-					add_trait = nars_naturalis
-					nars_naturalis_set_tier_xp_effect = yes
-				}
-			}
-		}
-
-		# Bring the courtier to court and notify the player
-		add_courtier = scope:selian_courtier
-		
-		send_interface_message = {
-			title = nars_courtiers.0001.t
-			desc = nars_courtiers.0001.desc
-			type = event_prowess_good_desc
-			left_icon = scope:selian_courtier
-		}
-
-		# Count down and either end the chain or schedule the next arrival
-		change_variable = {
-			name = number_of_invite_selian_countdown
-			subtract = 1
-		}
-
-		if = {
-			limit = { var:number_of_invite_selian_countdown = 0 }
-			remove_variable = number_of_invite_selian_countdown
-		}
-		else = {
-			clear_saved_scope = selian_courtier
-			trigger_event = {
-				id = nars_courtiers.0001
-				days = { 100 200 }
-			}
-		}
-	}
-}
-
 nars_courtiers.0002 = {
 	hidden = yes
 
@@ -196,10 +39,6 @@ nars_courtiers.0003 = {
 	hidden = yes
 
 	immediate = {
-		root = {
-			remove_short_term_gold = minor_gold_value
-			add_stress = minor_stress_impact_gain
-		}
 		send_interface_message = {
 			title = nars_courtiers.0003.t
 			desc = nars_courtiers.0003.desc
@@ -273,7 +112,7 @@ nars_courtiers.9000 = {
     }
 }
 
-#polimetis
+#pansofos
 nars_courtiers.0011 = {
     type = character_event
     title = nars_courtiers.0011.t
@@ -549,5 +388,126 @@ nars_courtiers.0011 = {
 				nars_naturalis_set_tier_xp_effect = yes
 			}
 		}
+	}
+}
+
+# Muster the Selino Exiles - the chancellor takes his instructions
+nars_courtiers.0020 = {
+	type = character_event
+	title = nars_courtiers.0020.t
+	desc = nars_courtiers.0020.desc
+	theme = nars_political
+
+	left_portrait = {
+		character = root
+		animation = personality_bold
+		camera = camera_event_left
+	}
+	right_portrait = {
+		character = scope:envoy
+		animation = chancellor
+		camera = camera_event_right
+	}
+
+	immediate = {
+		if = {
+			limit = { exists = cp:councillor_chancellor }
+			cp:councillor_chancellor = { save_scope_as = envoy }
+		}
+		else = {
+			create_character = {
+				location = root.location
+				culture = culture:selian
+				faith = root.faith
+				rite = root.rite
+				age = { 30 55 }
+				gender_female_chance = 50
+				diplomacy = { 10 20 }
+				save_scope_as = envoy
+				after_creation = {
+					add_character_flag = nars_muster_stand_in_envoy
+				}
+			}
+		}
+	}
+
+	option = {
+		name = nars_courtiers.0020.a
+	}
+
+	after = {
+		if = {
+			limit = {
+				scope:envoy = { has_character_flag = nars_muster_stand_in_envoy }
+			}
+			scope:envoy = { silent_disappearance_effect = yes }
+		}
+	}
+}
+
+# Muster the Selino Exiles - the heralds report back
+nars_courtiers.0022 = {
+	type = character_event
+	title = nars_courtiers.0022.t
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { var:nars_muster_answered = 0 }
+				desc = nars_courtiers.0022.desc_none
+			}
+			triggered_desc = {
+				trigger = { var:nars_muster_answered >= nars_muster_total_waves_value }
+				desc = nars_courtiers.0022.desc_all
+			}
+			desc = nars_courtiers.0022.desc_some
+		}
+	}
+	theme = nars_political
+
+	left_portrait = {
+		character = root
+		animation = thinking
+		camera = camera_event_left
+	}
+	right_portrait = {
+		character = scope:envoy
+		animation = chancellor
+		camera = camera_event_right
+	}
+
+	immediate = {
+		if = {
+			limit = { exists = cp:councillor_chancellor }
+			cp:councillor_chancellor = { save_scope_as = envoy }
+		}
+		else = {
+			create_character = {
+				location = root.location
+				culture = culture:selian
+				faith = root.faith
+				rite = root.rite
+				age = { 30 55 }
+				gender_female_chance = 50
+				diplomacy = { 10 20 }
+				save_scope_as = envoy
+				after_creation = {
+					add_character_flag = nars_muster_stand_in_envoy
+				}
+			}
+		}
+	}
+
+	option = {
+		name = nars_courtiers.0022.a
+	}
+
+	after = {
+		if = {
+			limit = {
+				scope:envoy = { has_character_flag = nars_muster_stand_in_envoy }
+			}
+			scope:envoy = { silent_disappearance_effect = yes }
+		}
+		remove_variable = nars_muster_answered
 	}
 }

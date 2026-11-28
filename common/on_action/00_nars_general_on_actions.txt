@@ -1,5 +1,4 @@
-﻿# --- 1. CORE SETUP EFFECT ---
-nars_one_time_maintenance_on_action = {
+﻿nars_one_time_maintenance_on_action = {
     trigger = {
         NOT = { has_character_flag = selian_initialized }
 		is_alive = yes
@@ -12,13 +11,6 @@ nars_one_time_maintenance_on_action = {
     }
 }
 
-# --- 1B. YEARLY TIER SYNC (UNGATED) ---
-# nars_one_time_maintenance_on_action above only ever fires ONCE per
-# character (it is gated behind selian_initialized), so it cannot keep
-# nars_naturalis' tier in sync after that first firing. Education rank
-# (and therefore the trait's tier) can still change well after game start
-# and after adulthood, so this runs every year, for as long as the
-# character holds the trait, completely independent of that flag.
 nars_naturalis_yearly_sync_on_action = {
     trigger = {
         is_alive = yes
@@ -29,7 +21,6 @@ nars_naturalis_yearly_sync_on_action = {
     }
 }
 
-# --- 2. STARTUP ON_ACTIONS ---
 on_game_start = {
     on_actions = {
         nars_global_world_setup_on_action
@@ -44,8 +35,6 @@ on_game_start_after_lobby = {
     }
 }
 
-# --- 3. CHARACTER CREATION HOOKS ---
-# This covers every possible way a character can enter the game
 on_character_created = { 
     effect = { nars_apply_setup_effect = yes } 
 }
@@ -59,17 +48,13 @@ on_ruler_designer_creation = {
     effect = { nars_apply_setup_effect = yes } 
 }
 
-# --- 4. GLOBAL SETUP ACTIONS ---
 nars_global_world_setup_on_action = {
     effect = {
         # One single loop for all character traits and XP syncing at game start
         every_living_character = {
             if = {
                 limit = { 
-                    OR = {
-                        is_ethnically_selian = yes
-                        has_culture = culture:selian
-                    }
+                    is_ethnically_selian = yes
                     NOT = { has_trait = nars_naturalis }
                 }
                 add_trait = nars_naturalis
@@ -90,13 +75,11 @@ nars_global_world_setup_on_action = {
                     is_ethnically_selian = yes
                 }
             }
-            nars_laamp_camp_setup_effect = yes
+            domicile ?= { nars_laamp_camp_setup_effect = yes }
         }
     }
 }
 
-
-# --- 5. MAINTENANCE HOOKS ---
 on_guest_arrived_from_pool = { on_actions = { nars_one_time_maintenance_on_action } }
 on_16th_birthday = { on_actions = { nars_one_time_maintenance_on_action } }
 on_birthday = { on_actions = { nars_one_time_maintenance_on_action } }
@@ -113,8 +96,6 @@ on_trait_added = {
     }
 }
 
-
-# --- 6. INTRO EVENTS ---
 nars_intro_on_start = {
     effect = {
         every_ruler = {
@@ -136,7 +117,6 @@ nars_intro_on_start = {
                 selian_settle_county_effect = yes
             }
         }
-        # 1. Player-Specific Intro Events
         every_player = {
             limit = {
                 is_alive = yes

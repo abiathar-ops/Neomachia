@@ -1,10 +1,4 @@
 ﻿l_english:
- recruit_nars_scheme: "Muster $game_concept_selianes$"
- recruit_nars_scheme_desc: "You attempt to recruit and muster $game_concept_selianes$ through diplomacy in hopes of convincing them to join your cause."
- recruit_nars_scheme_desc_general: "The #v $recruit_nars_scheme$#! Scheme is a [personal_scheme|E] in which you attempt to recruit and muster $game_concept_selianes$ through diplomacy in hopes of convincing them to join your cause.\n\n#flavor "Not even gods fight against necessity." - $alnars_anduril$#!"
- recruit_nars_scheme_SUCCESS_DESC: "You recruit new $game_concept_selianes$ through diplomacy to your cause"
- recruit_nars_scheme_action: "Muster $game_concept_selianes$"
- recruit_nars_scheme_invalidated_title: "@scheme_icon! Muster $game_concept_selianes$ Ends"
 
  piously_devote_scheme: "Pious Devotion"
  piously_devote_scheme_action: "Piously Devote"
@@ -15,7 +9,7 @@
  SCHEME_OWNER_ZEALOUS: "You are [GetTrait('zealous').GetName( owner )]: $VALUE|+0=$"
 
  mend_narsil_scheme: "Mend Narsíl"
- mend_narsil_scheme_desc: "You attempt to mend the shattered shards of [narsil|E] anew in hopes of solidifying your legitimacy among the $game_concept_selianes$."
+ mend_narsil_scheme_desc: "You attempt to mend the shattered shards of [narsil|E] anew in hopes of solidifying your legitimacy among the $game_concept_selino$."
  mend_narsil_scheme_desc_general: "The #v $narsil_shards_name$#! refuses easy binding; only through ritual, coin, and craft may it be made whole once more.\n\n#flavor "Not even gods fight against necessity." - $alnars_anduril$#!"
  mend_narsil_scheme_SUCCESS_DESC: "You will reforge #V [narsil|E]#! and claim it as an [artifact|E]!"
  mend_narsil_scheme_action: "Mend Narsíl"
@@ -29,8 +23,8 @@
  produce_amphora_scheme_invalidated_title: "@scheme_icon! Produce Amphora Ends"
 
  sponsor_meithios_scheme: "Sponsor Meíthiōs"
- sponsor_meithios_scheme_desc: "You fund [Glossary( 'Meíthiōs', 'MEITHIOS_GLOSS' )] to bring the unconverted pockets of your realm into the faith of the $game_concept_selianes$."
- sponsor_meithios_scheme_desc_general: "Gold and a steady stream of willing preachers, that is what it takes to bring the stubborn into the $game_concept_selianes$ [faith|E].\n\n#flavor "Faith moves mountains, yes, but gold moves men. For what are beliefs in the face of the material." - $alnars_anduril$#!"
+ sponsor_meithios_scheme_desc: "You fund [Glossary( 'Meíthiōs', 'MEITHIOS_GLOSS' )] to bring the unconverted pockets of your realm into the faith of the $game_concept_selino$."
+ sponsor_meithios_scheme_desc_general: "Gold and a steady stream of willing preachers, that is what it takes to bring the stubborn into the $game_concept_selino$ [faith|E].\n\n#flavor "Faith moves mountains, yes, but gold moves men. For what are beliefs in the face of the material." - $alnars_anduril$#!"
  sponsor_meithios_scheme_SUCCESS_DESC: "A [Glossary( 'Meíthiōs', 'MEITHIOS_GLOSS' )] sets out to bring a corner of your realm into the [faith|E]!"
  sponsor_meithios_scheme_action: "Sponsor Meíthiōs"
  sponsor_meithios_scheme_invalidated_title: "@scheme_icon! $sponsor_meithios_scheme$ Ends"

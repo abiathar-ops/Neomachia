@@ -1,0 +1,140 @@
+﻿##################################################
+###
+### The Schism of the Rites
+###
+### Two halves of one quarrel: Eleios holds to $nars_1_rite$,
+### Ilione carries $nars_2_rite$ out of the camps.
+### Structure follows vanilla's ep3_story_cycle_el_cid.
+###
+##################################################
+
+story_nars_schism_eleios = {
+	visible = yes
+
+	icon = { reference = "gfx/interface/icons/message_feed/religious.dds" }
+	background = { reference = "gfx/interface/illustrations/event_scenes/nars_temple.dds" }
+
+	visualization = {
+		character = {
+			variable_name = "nars_schism_eleios"
+			label = "NARS_SCHISM_ELEIOS_LABEL"
+		}
+		character = {
+			variable_name = "nars_schism_ilione"
+			label = "NARS_SCHISM_ILIONE_LABEL"
+		}
+		custom_string_key = "NARS_SCHISM_TIMETIC_STRING"
+		traits = {
+			nars_hegemon
+		}
+		tug_of_war_counter = {
+			variable_name = "nars_schism_momentum"
+			label = "NARS_SCHISM_MOMENTUM_LABEL"
+			tooltip = "NARS_SCHISM_MOMENTUM_TOOLTIP"
+			min_label = "NARS_SCHISM_ISOTIC_LABEL"
+			max_label = "NARS_SCHISM_TIMETIC_LABEL"
+			min = -5
+			max = 5
+		}
+	}
+
+	on_setup = {
+		set_variable = { name = nars_schism_momentum value = 0 }
+		nars_schism_find_founders_effect = yes
+	}
+
+	on_owner_death = {
+		nars_schism_inherit_or_end_effect = yes
+	}
+
+	# The story belongs to the rite, not to the person holding it.
+	effect_group = {
+		months = 1
+
+		trigger = {
+			exists = story_owner
+		}
+
+		triggered_effect = {
+			trigger = {
+				NOT = { story_owner = { rite = rite:nars_1_rite } }
+			}
+			effect = {
+				end_story = yes
+			}
+		}
+	}
+
+	on_end = {
+		remove_variable = nars_schism_eleios
+		remove_variable = nars_schism_ilione
+		remove_variable = nars_schism_momentum
+		debug_log = "$story_nars_schism_eleios$ ended on:"
+		debug_log_date = yes
+	}
+}
+
+story_nars_schism_ilione = {
+	visible = yes
+
+	icon = { reference = "gfx/interface/icons/message_feed/knight.dds" }
+	background = { reference = "gfx/interface/illustrations/event_scenes/nars_war.dds" }
+
+	visualization = {
+		character = {
+			variable_name = "nars_schism_ilione"
+			label = "NARS_SCHISM_ILIONE_LABEL"
+		}
+		character = {
+			variable_name = "nars_schism_eleios"
+			label = "NARS_SCHISM_ELEIOS_LABEL"
+		}
+		custom_string_key = "NARS_SCHISM_ISOTIC_STRING"
+		traits = {
+			nars_hegemon
+		}
+		tug_of_war_counter = {
+			variable_name = "nars_schism_momentum"
+			label = "NARS_SCHISM_MOMENTUM_LABEL"
+			tooltip = "NARS_SCHISM_MOMENTUM_TOOLTIP"
+			min_label = "NARS_SCHISM_TIMETIC_LABEL"
+			max_label = "NARS_SCHISM_ISOTIC_LABEL"
+			min = -5
+			max = 5
+		}
+	}
+
+	on_setup = {
+		set_variable = { name = nars_schism_momentum value = 0 }
+		nars_schism_find_founders_effect = yes
+	}
+
+	on_owner_death = {
+		nars_schism_inherit_or_end_effect = yes
+	}
+
+	effect_group = {
+		months = 1
+
+		trigger = {
+			exists = story_owner
+		}
+
+		triggered_effect = {
+			trigger = {
+				NOT = { story_owner = { rite = rite:nars_2_rite } }
+			}
+			effect = {
+				end_story = yes
+			}
+		}
+	}
+
+	on_end = {
+		remove_variable = nars_schism_eleios
+		remove_variable = nars_schism_ilione
+		remove_variable = nars_schism_momentum
+		debug_log = "$story_nars_schism_ilione$ ended on:"
+		debug_log_date = yes
+	}
+}
