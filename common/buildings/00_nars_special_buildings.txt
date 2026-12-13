@@ -9,6 +9,18 @@
 	can_construct = {
 	}
 
+	trade_good_need = {
+		trade_good = trade_good_stone
+		amount = basic_resource_need
+
+		modifiers = {
+			province_modifier = {
+				monthly_urban_tax_mult = normal_building_tax_tier_1
+				province_size_baseline_add = province_size_tier_1
+			}
+		}
+	}
+
 	type_icon = "icon_quarry.dds"
 
 	cost_gold = 0 # Paid for by the decision
@@ -38,7 +50,6 @@ aretaic_school_01 = {
 		monthly_lifestyle_xp_gain_mult = 0.2
 		cultural_head_fascination_mult = 0.2
 		learning_per_prestige_level = 2
-		rite_creation_piety_cost_mult = -0.1
 	}
 
 	county_modifier = {
@@ -91,7 +102,7 @@ aretaic_school_01 = {
 	}
 
 	trade_good_need = {
-		trade_good = trade_good_dyes
+		trade_good = trade_good_books_paper
 		amount = special_building_need_amount
 		can_be_filled_multiple_times = 5
 
@@ -99,15 +110,6 @@ aretaic_school_01 = {
 			province_modifier = {
 				control_baseline_add = special_building_need_control
 			}
-		}
-	}
-
-	trade_good_need = {
-		trade_good = trade_good_hemp
-		amount = special_building_need_amount
-		can_be_filled_multiple_times = 5
-
-		modifiers = {
 			county_modifier = {
 				prosperity_growth_factor = special_building_need_prosperity_medium
 			}

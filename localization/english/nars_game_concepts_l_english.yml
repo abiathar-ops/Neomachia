@@ -16,9 +16,9 @@
  game_concept_heroization: "Heroization"
  game_concept_hero: "Hero"
  game_concept_heroes: "Heroes"
- game_concept_heroized_desc: "A [character|E] who has, after their death, been declared Hero, achieving monumental [Glossary( 'Kleos', 'KLEOS_GLOSS' )] in addition to, and oftentimes, [sainthood|E] in their many respective faiths and, or rites.\n\n#flavor "Oh yes, many a short-lived are ones whom the gods love, but the glory and fame of their memories oftimes outlive the granite of their burial tombs." - $alnars_anduril$#!"
+ game_concept_heroized_desc: "A [character|E] who has, after their death, been declared Hero or its equivalent of [sainthood|E], achieving monumental [Glossary( 'Kleos', 'KLEOS_GLOSS' )] in the name of their respective culture and sacred beliefs.\n\n#flavor "Oh yes, many a short-lived are ones whom the gods love, but the glory and fame of their memories oftimes outlive the granite of their burial tombs." - $alnars_anduril$#!"
 
- game_concept_alva: "Creation Myth"
+ game_concept_alva: "$game_concept_selino$ Myth I"
  game_concept_alva_term: "Alvá"
  game_concept_alva_desc: "The Creator awoke from Chaos and shattered darkness, creating the first ray of light. He then fused himself completely into the universe and made up all of existence.\n\nHis body became the land and stars. One of his eyes became the sun, while the other became the moon. His spirit became [narses|E] His circulatory systems turned into the [enuo|E]; His digestive organs turned into the [phokas|E]; His brain and nerves turned into [stiano|E], and His remaining bodily fluids turned into the sea becoming life, of which the essence was humans. His stomach, His intestines, and the evil parts of His body turned into #v Alástōr#! of whom became father to devils and various kinds of unknown maleficent existences.\n\n#flavor "He woke in the Chaos, and the dark broke upon Him; then of His own body He made the world, that nothing within it would ever be strange to Him." - $alnars_anduril$#!"
 

@@ -391,123 +391,47 @@ nars_courtiers.0011 = {
 	}
 }
 
-# Muster the Selino Exiles - the chancellor takes his instructions
-nars_courtiers.0020 = {
-	type = character_event
-	title = nars_courtiers.0020.t
-	desc = nars_courtiers.0020.desc
-	theme = nars_political
+# Invite Selino - one arrival per firing, then re-sends itself until the countdown runs out.
+# Shaped after vanilla's minor_decisions.0001 (the invite_knights arrival event).
+nars_courtiers.0001 = {
+	hidden = yes
 
-	left_portrait = {
-		character = root
-		animation = personality_bold
-		camera = camera_event_left
-	}
-	right_portrait = {
-		character = scope:envoy
-		animation = chancellor
-		camera = camera_event_right
+	trigger = {
+		exists = var:number_of_invite_selian_countdown
 	}
 
 	immediate = {
+		# Pool lookup, fallback creation, add to court and the arrival toast.
+		recruit_nars_add_courtier_effect = yes
+
+		# Rare extras. Small by design; see 00_nars_muster_values.txt.
+		random = {
+			chance = nars_muster_pansofos_chance_value
+			trigger_event = {
+				id = nars_courtiers.0011
+				days = { 3 9 }
+			}
+		}
+		random = {
+			chance = nars_muster_misthios_chance_value
+			trigger_event = {
+				id = nars_hegemon.1100
+				days = { 3 9 }
+			}
+		}
+
+		change_variable = {
+			name = number_of_invite_selian_countdown
+			subtract = 1
+		}
+
 		if = {
-			limit = { exists = cp:councillor_chancellor }
-			cp:councillor_chancellor = { save_scope_as = envoy }
-		}
-		else = {
-			create_character = {
-				location = root.location
-				culture = culture:selian
-				faith = root.faith
-				rite = root.rite
-				age = { 30 55 }
-				gender_female_chance = 50
-				diplomacy = { 10 20 }
-				save_scope_as = envoy
-				after_creation = {
-					add_character_flag = nars_muster_stand_in_envoy
-				}
+			limit = { var:number_of_invite_selian_countdown = 0 }
+			clear_saved_scope = selian_courtier
+			trigger_event = {
+				id = nars_courtiers.0001
+				days = { 100 200 }
 			}
 		}
-	}
-
-	option = {
-		name = nars_courtiers.0020.a
-	}
-
-	after = {
-		if = {
-			limit = {
-				scope:envoy = { has_character_flag = nars_muster_stand_in_envoy }
-			}
-			scope:envoy = { silent_disappearance_effect = yes }
-		}
-	}
-}
-
-# Muster the Selino Exiles - the heralds report back
-nars_courtiers.0022 = {
-	type = character_event
-	title = nars_courtiers.0022.t
-	desc = {
-		first_valid = {
-			triggered_desc = {
-				trigger = { var:nars_muster_answered = 0 }
-				desc = nars_courtiers.0022.desc_none
-			}
-			triggered_desc = {
-				trigger = { var:nars_muster_answered >= nars_muster_total_waves_value }
-				desc = nars_courtiers.0022.desc_all
-			}
-			desc = nars_courtiers.0022.desc_some
-		}
-	}
-	theme = nars_political
-
-	left_portrait = {
-		character = root
-		animation = thinking
-		camera = camera_event_left
-	}
-	right_portrait = {
-		character = scope:envoy
-		animation = chancellor
-		camera = camera_event_right
-	}
-
-	immediate = {
-		if = {
-			limit = { exists = cp:councillor_chancellor }
-			cp:councillor_chancellor = { save_scope_as = envoy }
-		}
-		else = {
-			create_character = {
-				location = root.location
-				culture = culture:selian
-				faith = root.faith
-				rite = root.rite
-				age = { 30 55 }
-				gender_female_chance = 50
-				diplomacy = { 10 20 }
-				save_scope_as = envoy
-				after_creation = {
-					add_character_flag = nars_muster_stand_in_envoy
-				}
-			}
-		}
-	}
-
-	option = {
-		name = nars_courtiers.0022.a
-	}
-
-	after = {
-		if = {
-			limit = {
-				scope:envoy = { has_character_flag = nars_muster_stand_in_envoy }
-			}
-			scope:envoy = { silent_disappearance_effect = yes }
-		}
-		remove_variable = nars_muster_answered
 	}
 }

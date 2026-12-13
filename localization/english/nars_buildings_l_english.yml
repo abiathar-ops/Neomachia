@@ -24,7 +24,7 @@
 
  aretaic_school_01: "School of Virtue"
  aretaic_school_01_desc: "A sprawling complex of schools, the $building_aretaic_school_01$ echoes with hushed voices of philosophers racing in unravelling the secrets of the cosmos.\n\n#flavor "Life is short, the art long, and records longer still." - $alnars_anduril$#!"
- building_aretaic_school_01: "Aretaiké Scholí"
+ building_aretaic_school_01: "Mouseîon Aretês"
  building_aretaic_school_01_desc: "$aretaic_school_01_desc$"
 
  brothel_complex_01:0 "Leisure Quarters"

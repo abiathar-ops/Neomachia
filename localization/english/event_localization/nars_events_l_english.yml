@@ -42,15 +42,7 @@
  nars_courtiers.0003.t: "Herald Spurned"
  nars_courtiers.0003.desc: "This circuit ended in silence. The exiles of the [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )] sent no one back with the herald."
 
- nars_courtiers.0020.t: "Heralds for the Exiles"
- nars_courtiers.0020.desc: "My $councillor_chancellor$, [envoy.GetFirstNameNoTooltip], waits with the writs already drawn.\n\n#flavor "The roads to the [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )] are long, and our kin there are proud. Give me riders, give me your name to speak, and I will give you back [selino|E] enough to fill a hall. Though I will not promise which hall, nor how many."#!\n\nThree circuits, then, and the heralds are paid in my prestige rather than my coin."
- nars_courtiers.0020.a: "Ride. Do not come back empty-handed."
 
- nars_courtiers.0022.t: "The Heralds Return"
- nars_courtiers.0022.desc_none: "Twelve weeks of riding, and my $councillor_chancellor$ comes back with dust on the writs and no one behind [envoy.GetHerHim].\n\n#flavor "They heard me out in every [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )], and in every one they sent me off with the same courtesy and the same answer. They are not ready to be found."#!"
- nars_courtiers.0022.desc_some: "My $councillor_chancellor$ returns at last, and not alone.\n\n#flavor "Some would not leave the [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )], and I will not pretend otherwise. But those who came, came willingly, and they came because your name carried that far."#!"
- nars_courtiers.0022.desc_all: "Every circuit answered. My $councillor_chancellor$ returns with a train behind [envoy.GetHerHim] and the particular look of someone who intends to be thanked.\n\n#flavor "Three times I rode out, and three times the [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )] opened. They did not come for me. Word of you reached the exiles before I did."#!"
- nars_courtiers.0022.a: "Our hall is the fuller for it."
 
  nars_courtiers.0021.toast.t: "Sponsored Host Departs!"
  nars_courtiers.0021.toast.desc: "[new_adventurer.GetTitledFirstName] gathered a host and now marches against [target_kingdom_ruler.GetTitledFirstName]!"

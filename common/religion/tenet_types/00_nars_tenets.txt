@@ -74,6 +74,7 @@ tenet_nars_endgame = {
 	}
 
 	virtues = { 
+		consecrated_blood = { weight = 15 scale = 1.5 }
 		nars_naturalis = { weight = 15 scale = 3 }
 		nars_hegemon = { weight = 15 scale = 3 }
 		loyal = { weight = 15 scale = 1 }

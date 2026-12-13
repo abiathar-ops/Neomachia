@@ -30,3 +30,5 @@ brothel too op, selian incursion shouldnt change capital, change nars_hegemon ev
 61. Muster the selianes exiles -> Invite Selino (priority just above knights)
 62. Loc error for all building references ![alt text](image.png) Special building decision doesn't even work so figure out the new mechanics (should be in found a university decision)
 63. Special_building for construction doesn't get replaced by aretaic school. It's advisable to find the alternative from vanilla cases such as great plaza?
+64. Sword-Dance ritual decision for the Ilione's rite (basically a sword dance ritual wherein you can duel one of your courtiers. Should use one of the event chains to train?)
+65. Meithios scheme is still good but the event itself is annoying

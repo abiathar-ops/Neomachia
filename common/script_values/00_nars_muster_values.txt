@@ -1,14 +1,10 @@
-﻿# Muster the Selino Exiles - fixed-duration story cycle
-# Length and headcount are modelled on vanilla's invite_knights_decision:
-# three circuits, one per four weeks, paid for up front in prestige.
+﻿# Invite Selino - values.
+# The arrivals themselves are no longer rolled: the decision guarantees them the way
+# vanilla's invite_knights_decision does. These only scale the two rare extras.
 
 nars_muster_total_waves_value = 3
-nars_muster_wave_interval_weeks_value = 4
-nars_muster_total_weeks_value = 12
 
-# Chance, in percent, that one herald's circuit brings a Selian to court.
-# Never shown to the player; the story cycle displays the weeks remaining.
-# Character scope.
+# Scaling base, character scope. Not used for arrivals any more.
 nars_muster_chance_value = {
 	value = 30
 
@@ -38,60 +34,17 @@ nars_muster_chance_value = {
 	max = 90
 }
 
+# Rare extras. Deliberately small: roughly 1-6% and 1-3% per arrival.
 nars_muster_pansofos_chance_value = {
 	value = nars_muster_chance_value
-	multiply = 0.3
-	min = 2
-	max = 25
+	multiply = 0.08
+	min = 1
+	max = 6
 }
 
 nars_muster_misthios_chance_value = {
 	value = nars_muster_chance_value
-	multiply = 0.1
+	multiply = 0.03
 	min = 1
-	max = 8
-}
-
-# The same three formulas, reached from the story cycle scope.
-nars_muster_chance_story_value = {
-	value = 30
-
-	if = {
-		limit = { story_owner = { highest_held_title_tier >= tier_empire } }
-		add = 20
-	}
-	else_if = {
-		limit = { story_owner = { highest_held_title_tier >= tier_kingdom } }
-		add = 15
-	}
-	else_if = {
-		limit = { story_owner = { highest_held_title_tier >= tier_duchy } }
-		add = 10
-	}
-	else_if = {
-		limit = { story_owner = { highest_held_title_tier >= tier_county } }
-		add = 5
-	}
-
-	add = {
-		value = story_owner.prestige_level
-		multiply = 5
-	}
-
-	min = 10
-	max = 90
-}
-
-nars_muster_pansofos_chance_story_value = {
-	value = nars_muster_chance_story_value
-	multiply = 0.3
-	min = 2
-	max = 25
-}
-
-nars_muster_misthios_chance_story_value = {
-	value = nars_muster_chance_story_value
-	multiply = 0.1
-	min = 1
-	max = 8
+	max = 3
 }

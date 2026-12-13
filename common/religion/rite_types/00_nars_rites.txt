@@ -12,6 +12,12 @@
 		tenet_nars_erudition
 	}
 
+	doctrines = {
+    	special_doctrine_meat_forbidden_temples
+    	doctrine_alcohol_forbidden
+		doctrine_usury_forbidden
+    }
+
 	cultures = { selian }
 }
 
@@ -28,6 +34,12 @@ nars_2_rite = {
 		tenet_nars_warlike
 		tenet_nars_deviance
 	}
+
+	doctrines = {
+    	doctrine_diet_unrestricted
+    	doctrine_alcohol_permitted
+		doctrine_usury_accepted
+    }
 
 	cultures = { selian }
 }

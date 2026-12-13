@@ -93,7 +93,7 @@ pick_aretaic_school_barony = {
 					name = university
 					value = yes
 				}
-				add_special_district = constructing_cranes_district
+				add_special_district = aretaic_school_district
 			}
 			scope:barony.county = {
 				add_county_modifier = {
@@ -255,7 +255,7 @@ pick_brothel_barony = {
 		}
 		hidden_effect = {
 			scope:barony.title_province = {
-				add_special_district = constructing_cranes_district
+				add_special_district = aretaic_school_district
 			}
 			scope:barony.county = {
 				add_county_modifier = {

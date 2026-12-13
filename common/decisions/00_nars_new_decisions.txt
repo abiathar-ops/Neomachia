@@ -7,7 +7,7 @@
 	decision_group_type = courtier
 	
 	cost = {
-		value = medium_prestige_value
+		prestige = medium_prestige_value
 	}
 
 	cooldown = { years = invite_knights_decision_cooldown_value }
@@ -39,14 +39,6 @@
 		is_imprisoned = no
 		is_adult = yes
 		has_contagious_deadly_disease_trigger = no
-		custom_tooltip = {
-			text = decision_recruit_nars_ongoing
-			NOT = {
-				any_owned_story = {
-					story_type = story_muster_selino
-				}
-			}
-		}
 		OR = {
 			is_ai = no
 			max_number_of_knights > 0
@@ -56,8 +48,21 @@
 	effect = {
 		custom_tooltip = {
 			text = decision_recruit_nars_start_tt
-			create_story = story_muster_selino
-			trigger_event = { id = nars_courtiers.0020 }
+
+			add_character_flag = {
+				flag = muster_selino_decision_active
+				years = 3
+			}
+			set_variable = {
+				name = number_of_invite_selian_countdown
+				value = nars_muster_total_waves_value
+				days = 1000
+			}
+			trigger_event = {
+				id = nars_courtiers.0001
+				days = { 20 40 }
+			}
+			
 			close_view = {
 				view = decisions
 				player = root
@@ -81,6 +86,7 @@ decision_piously_devote = {
 	}
 	desc = decision_piously_devote_desc
 	selection_tooltip = decision_piously_devote_tooltip
+	decision_group_type = religious
 
 	sort_order = 900
 	

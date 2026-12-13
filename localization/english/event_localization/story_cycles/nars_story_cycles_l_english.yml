@@ -24,15 +24,6 @@
  SPONSOR_MISSIONARIES_VALUE_MIN_LABEL: ""
  SPONSOR_MISSIONARIES_VALUE_MAX_LABEL: ""
 
- story_muster_selino: "Muster $game_concept_selino$"
- story_muster_selino_desc: "My heralds ride the hidden [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )] to call our stubborn kin out of their exile and into my [court|E]."
- MUSTER_SELIANES_PRACTICAL_INFORMATION_STRING: "The heralds are abroad for #V [Story.MakeScope.Var('muster_weeks_left').GetValue|0]#! more weeks, which is #V [Story.MakeScope.Var('muster_waves_left').GetValue|0]#! more circuits of the [Glossary( 'Akropóleis', 'AKROPOLIS_GLOSS' )].\n\nA circuit may bring #P 1-2#! [selino|E] into your [court|E], or nothing at all. The more [prestige|E] you hold and the higher your [title|E] rank, the likelier the exiles are to answer."
- MUSTER_SELIANES_COUNTER_TOOLTIP: "The weeks left before your heralds return and the #V $story_muster_selino$#! ends.\n\nA circuit rides out every four weeks."
- MUSTER_SELIANES_VALUE_LABEL: "Weeks until the heralds return:"
- MUSTER_SELIANES_VALUE_MIN_LABEL: "Due back"
- MUSTER_SELIANES_VALUE_MAX_LABEL: "Just departed"
-
- # --- The Schism of the Rites ---
  story_nars_schism_eleios: "The Schism: $nars_1_rite$"
  story_nars_schism_eleios_desc: "[eleios|E] never asked for a rite of his own. The quarrel was made for him, and now the $nars_1_rite_adherent_plural$ look to whoever holds his seat to keep what is oldest from being shouted down."
  story_nars_schism_ilione: "The Schism: $nars_2_rite$"

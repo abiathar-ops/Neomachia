@@ -7,26 +7,32 @@ nars_construction.0001 = {
 
     immediate = {
         play_music_cue = mx_cue_positive_effect
+        # Nothing below is safe without a site, so bail out rather than
+        # running every effect in an empty scope.
         random_sub_realm_county = {
             limit = {
                 has_county_modifier = nars_construction_modifier
             }
             save_scope_as = construction_site
         }
-        hidden_effect = {
-            scope:construction_site = {
-                remove_county_modifier = nars_construction_modifier
-                title_province = {
-                    remove_building = constructing_cranes_01
-                    add_special_district = aretaic_school_district
+        if = {
+            limit = { exists = scope:construction_site }
+
+            hidden_effect = {
+                scope:construction_site = {
+                    remove_county_modifier = nars_construction_modifier
+                    title_province = {
+                        remove_district_type = constructing_cranes_district
+                        add_special_district = aretaic_school_district
+                    }
                 }
             }
-        }
-        send_interface_message = {
-            type = event_prowess_good_desc
-            title = nars_construction.0001.title
-            desc = nars_construction.0001.desc
-            left_icon = scope:construction_site.holder
+            send_interface_message = {
+                type = event_prowess_good_desc
+                title = nars_construction.0001.title
+                desc = nars_construction.0001.desc
+                left_icon = scope:construction_site.holder
+            }
         }
     }
 }
@@ -37,26 +43,32 @@ nars_construction.0002 = {
 
     immediate = {
         play_music_cue = mx_cue_positive_effect
+        # Nothing below is safe without a site, so bail out rather than
+        # running every effect in an empty scope.
         random_sub_realm_county = {
             limit = {
                 has_county_modifier = nars_construction_modifier
             }
             save_scope_as = construction_site
         }
-        hidden_effect = {
-            scope:construction_site = {
-                remove_county_modifier = nars_construction_modifier
-                title_province = {
-                    remove_building = constructing_cranes_01
-                    add_special_district = brothel_complex_district
+        if = {
+            limit = { exists = scope:construction_site }
+
+            hidden_effect = {
+                scope:construction_site = {
+                    remove_county_modifier = nars_construction_modifier
+                    title_province = {
+                        remove_district_type = constructing_cranes_district
+                        add_special_district = brothel_complex_district
+                    }
                 }
             }
-        }
-        send_interface_message = {
-            type = event_prowess_good_desc
-            title = nars_construction.0002.title
-            desc = nars_construction.0002.desc
-            left_icon = scope:construction_site.holder
+            send_interface_message = {
+                type = event_prowess_good_desc
+                title = nars_construction.0002.title
+                desc = nars_construction.0002.desc
+                left_icon = scope:construction_site.holder
+            }
         }
     }
 }

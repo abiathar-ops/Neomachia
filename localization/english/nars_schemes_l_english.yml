@@ -3,7 +3,7 @@
  piously_devote_scheme: "Pious Devotion"
  piously_devote_scheme_action: "Piously Devote"
  piously_devote_scheme_desc: "I will piously devote myself in the nearby temples, learning new passages as I spend time gleaning timeless wisdom."
- piously_devote_scheme_desc_general: "#v $piously_devote_scheme$#! is a [personal_scheme|E] in which you attempt to gain [piety|E], [skill|E], and other [traits|E] through piously devoting yourself in service for the [gods|E] of tradition.\n\n#flavor "Not even gods fight against necessity." - $alnars_anduril$#!"
+ piously_devote_scheme_desc_general: "#v $piously_devote_scheme$#! is a [personal_scheme|E] in which you attempt to gain [piety|E], [skill|E], and other [traits|E] through piously devoting yourself in service for the gods of old tradition.\n\n#flavor "Not even gods fight against necessity." - $alnars_anduril$#!"
  piously_devote_scheme_SCHEME_SUCCESS_DESC: "You improve your skills, learning, or gain a trait and its experience"
  SCHEME_OWNER_CYNICAL: "You are [GetTrait('cynical').GetName( owner )]: $VALUE|+0=$"
  SCHEME_OWNER_ZEALOUS: "You are [GetTrait('zealous').GetName( owner )]: $VALUE|+0=$"
