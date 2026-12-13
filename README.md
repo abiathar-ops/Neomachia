@@ -10,4 +10,4 @@ Assets from Realm of the Exile and Apotheosis: The Hellenic Age.
 
 ---
 \
-<sup>Version 2.22 "Stasis" · Crusader Kings III 1.20 "Crozier"</sub>
+<sup>Version 2.22 "Stasis" · Crusader Kings III 1.21.0.3 "Florin"</sub>
