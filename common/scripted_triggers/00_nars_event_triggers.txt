@@ -50,7 +50,7 @@ nars_is_ruler_scope_available = {
 	}
 }
 
-is_barony_valid_for_aretaic_school = {
+is_barony_valid_for_akademeia = {
 	nars_is_ruler_scope_available = {
 		HOLDER = $HOLDER$
 	}
@@ -59,11 +59,11 @@ is_barony_valid_for_aretaic_school = {
     }
 	is_leased_out = no
 	title_province = {
-		NOT = { has_building_or_higher = aretaic_school_01 }
+		NOT = { has_building_or_higher = akademeia_01 }
 	}
 }
 
-is_barony_valid_for_brothel_complex = {
+is_barony_valid_for_hedoneion = {
 	nars_is_ruler_scope_available = {
 		HOLDER = $HOLDER$
 	}
@@ -72,6 +72,6 @@ is_barony_valid_for_brothel_complex = {
     }
 	is_leased_out = no
 	title_province = {
-		NOT = { has_building_or_higher = brothel_complex_01 }
+		NOT = { has_building_or_higher = hedoneion_01 }
 	}
 }

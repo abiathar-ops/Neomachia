@@ -1,34 +1,44 @@
-To do:
-1. Balance MAA
-2. Narsopolis special building 
-5. Polish decision rewards -> see Iranian Resurgence
-10. More events to Evangelizing and other ones
-12. Events for Selian scholar/knight characters gained from Aretaic School
-14. Innovation should give Siege Damage to optimatoi? (Too OP..?)
-15. Custom Special Doctrine (e.g. Rightful Rulers of the World) to the Selians.
-17. Scout Talents -> From Aretaike Scholi, find a good selian courtier and legendary characters.
-31. Delphic Maxims for Scroll Reading Activity (https://en.wikipedia.org/wiki/Delphic_maxims)
-34. story_cycle for nars_hegemon (POLISH TS)
-35. polish the casus belli to have events
-37. Echoes of History for Selians
-41. Hold a Triumph Decision
-43. Casus Belli still broken
-44. Make MAA for sieges
-45. Revamp nars_hegemon events
-brothel too op, selian incursion shouldnt change capital, change nars_hegemon events limit it so that if you get conqueror the events wont spam. Find a way to spread cultures more, fertility should be less
-47. Make events for them on_complete
-48. Make recruit Selians into a story that goes into a set amount of days (cost from the scheme should be given from the start(i.e. make it fixed)) Event intro should use the court diplomat. Prerequisite should be that here's at least one selian culture county in your realm. Events should remove the minus gold and stress and instead make it a net prestige cost upon making the decision.
-52. Research the tenets
-53. A courtier that shares your faith sends to a county to evangelize it and convert it to the root culture/faith. Not use story? Simple like evangelize slav. Make it repeatable, possible but should be executed at scheme start then if you have a scheme and cancel it, it should have a huge cooldown (to prevent people from cancelling and doing it again thus bypassing the scheme phase period for the next courtier converter)?
-54. There should be a 'Primary' tenet for the three rites. These three can't be used at the same time by a rite and so is exclusive.
-55. Make decision where you pick an unconverted duchy to convert them (doctrine_parameter_enable_selian_duchy_conversion)
-56. Make more illustrious holy artifacts so Selians can make holy site, tenet for adopt holy site need
-57. Artifact graphics
-58. Buff culture tradition
-59. Faith tenet should use the update's new renaming system
-60. Patron Hero decision should have a pop-up like the diplomacy effect from intro
-61. Muster the selianes exiles -> Invite Selino (priority just above knights)
-62. Loc error for all building references ![alt text](image.png) Special building decision doesn't even work so figure out the new mechanics (should be in found a university decision)
-63. Special_building for construction doesn't get replaced by aretaic school. It's advisable to find the alternative from vanilla cases such as great plaza?
-64. Sword-Dance ritual decision for the Ilione's rite (basically a sword dance ritual wherein you can duel one of your courtiers. Should use one of the event chains to train?)
-65. Meithios scheme is still good but the event itself is annoying
+1. Bugs & High-Priority Fixes
+#43: Fix broken Casus Belli.
+#63: Fix special_building replacement issue where construction isn't replaced by the Aretaic School (check vanilla alternatives like Great Plaza).
+Unnumbered: Prevent Selian incursion from changing the capital.
+Unnumbered: Limit nars_hegemon events so they don't spam when the player has the Conqueror trait.
+
+2. Balance & Tuning
+#1: Balance Men-at-Arms (MAA).
+#14: Evaluate whether an innovation should grant Siege Damage to Optimatoi (assess if too OP).
+#58: Buff culture tradition.
+Unnumbered: Nerf the brothel (currently too OP).
+Unnumbered: Lower overall fertility rates.
+Unnumbered: Find a way to spread cultures more effectively.
+
+3. Religion, Tenets & Doctrines
+#52: Research faith tenets.
+#53: Create a repeatable county conversion/evangelization mechanic using a courtier of the same faith (similar to Evangelize the Slavs rather than a story cycle). Execute at scheme start, with a heavy cooldown upon cancellation to prevent phase-period exploits.
+#54: Create an exclusive "Primary" tenet for each of the three rites so they cannot be used simultaneously.
+#56: Add more illustrious holy artifacts so Selians can establish holy sites, plus the required tenet for adopting holy sites.
+#59: Update faith tenets to use the game update's new renaming system.
+
+4. Decisions & Schemes
+#5: Polish decision rewards (use Iranian Resurgence as a reference).
+#17: Scout Talents — Allow finding a strong Selian courtier and legendary characters from the Aretaike Scholi.
+#41: Add Hold a Triumph decision.
+#55: Add decision to pick and convert an unconverted duchy (doctrine_parameter_enable_selian_duchy_conversion).
+#60: Add a diplomacy-style toast pop-up to the Patron Hero decision.
+#61: Adjust Muster the Selianes Exiles -> Invite Selino (set priority just above knights).
+#64: Add Sword-Dance Ritual decision for Ilione's rite in addition to a decision to duel a courtier; tie into one of the training event chains.
+#65: Rework the Meithios scheme event (keep the scheme mechanics, replace/improve the annoying event itself).
+
+5. Events & Story Cycles
+#10: Add more events to Evangelizing and related mechanics.
+#12: Add events for Selian scholar/knight characters gained from the Aretaic School.
+#31: Add Delphic Maxims to the Scroll Reading Activity ([https://en.wikipedia.org/wiki/Delphic_maxims](https://en.wikipedia.org/wiki/Delphic_maxims)).
+#34: Polish the story_cycle for nars_hegemon.
+#35: Polish the Casus Belli to include events.
+#37: Add Echoes of History for Selians.
+#45: Revamp nars_hegemon events.
+#47: Add on_complete events for them.
+
+6. Military, Buildings & Assets
+#44: Create Men-at-Arms (MAA) specifically for sieges.
+#57: Add artifact graphics.

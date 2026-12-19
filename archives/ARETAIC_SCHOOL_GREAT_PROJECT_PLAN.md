@@ -61,13 +61,13 @@ project_contributions = {
 
 | Phase | What happens | Where it lives |
 |---|---|---|
-| **0 — Unlock** | `decision_establish_archive` stops granting anything. It pays prestige, sets `global_var:established_aretaic_school`, and says the project can now be planned. The barony picker is retired — the Great Projects UI picks the province. | existing decision |
+| **0 — Unlock** | `decision_establish_archive` stops granting anything. It pays prestige, sets `global_var:established_akademeia`, and says the project can now be planned. The barony picker is retired — the Great Projects UI picks the province. | existing decision |
 | **1 — Plan** | Player opens Great Projects, chooses a valid province, pays `cost`. | `can_start_planning`, `is_location_valid`, `cost` |
 | **2 — Contribute** | Two required contributions, `stone` and `timber`, plus optional `scholars`. Vassals invited via the default interaction. Optional funding closes at 50% progress. | `project_contributions` |
 | **3 — Build** | `construction_time` days tick down natively. No story, no monthly event, no cranes. | `construction_time` |
-| **4 — Complete** | Slot opened, district set, `aretaic_school_01` placed, flavour event fired, construction modifier cleared. | `on_complete` |
+| **4 — Complete** | Slot opened, district set, `akademeia_01` placed, flavour event fired, construction modifier cleared. | `on_complete` |
 
-**What this retires:** `constructing_cranes_district`, `constructing_cranes_01`, the 180–365 day timer, the whole swap block in `nars_construction.0001` (and with it both bugs in §2 of the error report), and the barony-picker decision `pick_aretaic_school_barony`.
+**What this retires:** `constructing_cranes_district`, `constructing_cranes_01`, the 180–365 day timer, the whole swap block in `nars_construction.0001` (and with it both bugs in §2 of the error report), and the barony-picker decision `pick_akademeia_barony`.
 
 **What it gains:** inheritance for free (`owner = province_owner_top_liege`, with `scope:founder` and `scope:founder_heir` available throughout), vassal contributions, a real progress bar, and an expansion path — later you can add sub-buildings to the district's `buildings = { }` list, each with its own `great_project_type`, exactly as the Plaza does with its thirteen.
 
@@ -80,8 +80,8 @@ project_contributions = {
 `common/districts/00_nars_districts.txt`
 
 ```
-aretaic_school_district = {
-	primary_building = aretaic_school_01
+akademeia_district = {
+	primary_building = akademeia_01
 
 	background = {
 		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
@@ -106,7 +106,7 @@ New file `common/great_projects/types/00_nars_projects.txt`
 @nars_project_icon = "gfx/interface/icons/great_projects/_default.dds"
 @nars_project_illustration = "gfx/interface/illustrations/event_scenes/nars_war.dds"
 
-nars_aretaic_school_project = {
+nars_akademeia_project = {
 	icon = {
 		reference = @nars_project_icon
 	}
@@ -115,12 +115,12 @@ nars_aretaic_school_project = {
 	}
 
 	name = {
-		desc = great_project_type_nars_aretaic_school_project
+		desc = great_project_type_nars_akademeia_project
 	}
 
 	is_shown = {
 		is_selian = yes
-		exists = global_var:established_aretaic_school
+		exists = global_var:established_akademeia
 	}
 
 	province_filter = capital
@@ -131,7 +131,7 @@ nars_aretaic_school_project = {
 			top_liege = {
 				custom_tooltip = {
 					text = only_single_great_project_type_allowed
-					is_planning_great_project = nars_aretaic_school_project
+					is_planning_great_project = nars_akademeia_project
 				}
 			}
 		}
@@ -145,7 +145,7 @@ nars_aretaic_school_project = {
 				text = GREAT_PROJECT_CAN_PLAN
 				NOT = {
 					any_great_project_in_province = {
-						great_project_type = nars_aretaic_school_project
+						great_project_type = nars_akademeia_project
 					}
 				}
 			}
@@ -238,14 +238,14 @@ nars_aretaic_school_project = {
 		scope:province = {
 			if = {
 				limit = { has_great_district_slot = no }
-				hidden_effect = { set_great_district_slot = aretaic_school_district }
+				hidden_effect = { set_great_district_slot = akademeia_district }
 			}
 			if = {
 				limit = { has_great_district = no }
-				set_great_district = aretaic_school_district
+				set_great_district = akademeia_district
 			}
 			great_district ?= {
-				show_as_tooltip = { add_building = aretaic_school_01 }
+				show_as_tooltip = { add_building = akademeia_01 }
 			}
 			county ?= {
 				remove_county_modifier = nars_construction_modifier
@@ -272,13 +272,13 @@ nars_aretaic_school_project = {
 	effect = {
 		custom_tooltip = decision_establish_archive_effect_tooltip
 		set_global_variable = {
-			name = established_aretaic_school
+			name = established_akademeia
 			value = yes
 		}
 	}
 ```
 
-Everything else in `decision_establish_archive` stays. `pick_aretaic_school_barony` is deleted, along with its widget, its `add_special_district`, and the two `trigger_event` timers.
+Everything else in `decision_establish_archive` stays. `pick_akademeia_barony` is deleted, along with its widget, its `add_special_district`, and the two `trigger_event` timers.
 
 ### 4. Event — strip the swap
 
@@ -287,15 +287,15 @@ Everything else in `decision_establish_archive` stays. `pick_aretaic_school_baro
 ### 5. Localization
 
 ```
- great_project_type_nars_aretaic_school_project: "Aretaiké Scholí"
- great_project_type_tooltip_nars_aretaic_school_project: "…"
- great_project_name_nars_aretaic_school_project: "…"
- great_project_type_nars_aretaic_school_project_contribution_stone: "Quarried Stone"
- great_project_type_nars_aretaic_school_project_contribution_stone_desc: "…"
- great_project_type_nars_aretaic_school_project_contribution_timber: "Seasoned Timber"
- great_project_type_nars_aretaic_school_project_contribution_timber_desc: "…"
- great_project_type_nars_aretaic_school_project_contribution_scholars: "Endowed Scholars"
- great_project_type_nars_aretaic_school_project_contribution_scholars_desc: "…"
+ great_project_type_nars_akademeia_project: "Aretaiké Scholí"
+ great_project_type_tooltip_nars_akademeia_project: "…"
+ great_project_name_nars_akademeia_project: "…"
+ great_project_type_nars_akademeia_project_contribution_stone: "Quarried Stone"
+ great_project_type_nars_akademeia_project_contribution_stone_desc: "…"
+ great_project_type_nars_akademeia_project_contribution_timber: "Seasoned Timber"
+ great_project_type_nars_akademeia_project_contribution_timber_desc: "…"
+ great_project_type_nars_akademeia_project_contribution_scholars: "Endowed Scholars"
+ great_project_type_nars_akademeia_project_contribution_scholars_desc: "…"
 ```
 
 ---
@@ -311,4 +311,4 @@ Everything else in `decision_establish_archive` stays. `pick_aretaic_school_baro
 
 ## Fallback if the UI turns out to be DLC-locked
 
-Keep the school a `type = special` district and fix the current flow instead: the decision calls `add_special_district_slot = aretaic_school_district`, the player constructs the building normally, and `aretaic_school_01` gets `can_construct` requirements plus `show_disabled = yes` — which is precisely what vanilla did to its own university when it retired the found-a-university decision.
+Keep the school a `type = special` district and fix the current flow instead: the decision calls `add_special_district_slot = akademeia_district`, the player constructs the building normally, and `akademeia_01` gets `can_construct` requirements plus `show_disabled = yes` — which is precisely what vanilla did to its own university when it retired the found-a-university decision.

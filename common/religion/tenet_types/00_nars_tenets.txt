@@ -63,6 +63,15 @@ tenet_nars_endgame = {
 		tenet_miles_christi_holy_weapon_blessing	# Enuo: warlike
 		tenet_miles_christi_combat_fulfillment		# Enuo: warlike
 	}
+	traits = {
+		virtues = {
+			loyal = { weight = 20 scale = 1 }
+		}
+		sins = {
+			disloyal = { weight = 20 scale = 1 }
+		}
+	}
+
 
 	character_modifier = {
 		monthly_influence = 0.5
@@ -71,13 +80,6 @@ tenet_nars_endgame = {
 		learning_per_stress_level = 1				# Narses: sanguine
 		prosperity_growth_factor = 0.125			# best of erudition / sanguine
 		domain_tax_mult = 0.25						# Phokas: banking
-	}
-
-	virtues = { 
-		consecrated_blood = { weight = 15 scale = 1.5 }
-		nars_naturalis = { weight = 15 scale = 3 }
-		nars_hegemon = { weight = 15 scale = 3 }
-		loyal = { weight = 15 scale = 1 }
 	}
 
 	personal_tenet_modifier = {
@@ -152,9 +154,17 @@ tenet_nars_pantheon = {
 		tenet_benevolent_governance_disaster_relief_fulfillment	# +S2
 		temporal_condemnation_enabled				# S2
 		temporal_condemnation_criminal				# S2
-		enable_piously_devote
 		inspection_gives_devotion			
 	}
+	traits = {
+		virtues = {
+			calm = { weight = 15 scale = 1 }
+		}
+		sins = {
+			wrathful = { weight = 15 scale = 1 }
+		}
+	}
+
 
 	personal_tenet_parameters = {
 		divine_the_stars_active
@@ -210,7 +220,6 @@ tenet_nars_erudition = {
 		literalism_holy_war_cb_active
 		next_level_monasteries
 		tenet_pentarchy_holy_site_prosperity		# S3
-		pilgrimage_decision_active					# +S3
 		legalism_reduced_faction_virtues			# S2
 		tenet_legalism_sinful_revocation			# S2
 		tenet_scholasticism_university_bonus
@@ -218,6 +227,16 @@ tenet_nars_erudition = {
 		tenet_scholasticism_court_scholar
 		tenet_divine_liturgy_temple_piety
 	}
+	traits = {
+		virtues = {
+			lifestyle_scholar = { weight = 40 scale = 1 }
+		}
+		sins = {
+			cynical = { weight = 20 scale = 1 }
+			arbitrary = { weight = 20 scale = 1 }
+		}
+	}
+
 
 	personal_tenet_character_modifier = {
 		monthly_lifestyle_xp_gain_mult = 0.1
@@ -226,6 +245,7 @@ tenet_nars_erudition = {
 	personal_tenet_parameters = {
 		tenet_pentarchy_pilgrim_circuit
 		tenet_pentarchy_pilgrim_circuit_companions
+		tenet_filial_piety_education_completion_reward
 	}
 }
 
@@ -278,6 +298,17 @@ tenet_nars_sanguine = {
 		tenet_esotericism_eccentric_bonuses
 		#less_likely_to_become_infirm
 	}
+	traits = {
+		virtues = {
+			temperate = { weight = 20 scale = 1 }
+			stubborn = { weight = 20 scale = 1 }
+		}
+		sins = {
+			gluttonous = { weight = 20 scale = 1 }
+			fickle = { weight = 20 scale = 1 }
+		}
+	}
+
 
 	character_modifier = {
 		cultural_head_fascination_mult = 0.1
@@ -339,6 +370,7 @@ tenet_nars_artisans = {
 	}
 
 	parameters = {
+		reduced_vassal_religion_discontent
 		tenet_tax_increase_per_piety_level			# S5 piety -> gold
 		tenet_simony_wealth_fulfillment
 		tenet_adaptive_conversion_resistance
@@ -352,8 +384,10 @@ tenet_nars_artisans = {
 
 	traits = {
 		virtues = {
-			lifestyle_pottery = { weight = 30 scale = 2 }
-			architect = { weight = 15 scale = 1 }
+			lifestyle_pottery = { weight = 40 scale = 1 }
+		}
+		sins = {
+			improvident = { weight = 40 scale = 1 }
 		}
 	}
 
@@ -410,7 +444,7 @@ tenet_nars_warlike = {
 		multiply = 5
 	}
 
-	divergence_multiplier = 0.95
+	divergence_multiplier = 0.30
 	
 	is_shown = {
 		religion_tag = nars_religion
@@ -432,29 +466,24 @@ tenet_nars_warlike = {
 
 	traits = {
 		virtues = {
-			strong = { weight = 30 scale = 2 }
+			strong = { weight = 40 scale = 1 }
 		}
 		sins = {
-			weak = { weight = 30 scale = 2 }
+			weak = { weight = 40 scale = 1 }
 		}
 	}
 
 	character_modifier = {
+		knight_limit = 2
 		ai_war_chance = 0.25
 		ai_war_cooldown = -5
 		prowess_per_piety_level = 1					# S9 piety -> prowess
 		accolade_glory_gain_mult = 0.2
-		monthly_piety_gain_per_knight_mult = 0.01
-		holy_order_hire_cost_mult = -0.15
-	}
-
-	personal_tenet_modifier = {
-		knight_limit = 2
+		monthly_piety_gain_per_knight_mult = 0.05
 	}
 
 	personal_tenet_parameters = {
 		tenet_adaptive_study_rite_bonus				# +
-		adaptive_study_rite_cultural_acceptance		# +
 		tenet_pursuit_of_power_war_victory_fulfillment
 		tenet_human_sacrifice_execution_piety_bonus	# moved here: personal-only flag
 		tenet_miles_christi_holy_warrior_trait		# +
@@ -491,7 +520,7 @@ tenet_nars_crusade = {
 	desc = tenet_nars_crusade_desc
 	icon = tenet_nars_2_rite #tenet_armed_pilgrimages
 
-	divergence_multiplier = 0.95
+	divergence_multiplier = 0.30
 
 	is_shown = {
 		religion_tag = nars_religion
@@ -505,18 +534,23 @@ tenet_nars_crusade = {
 		multiply = 5
 	}
 	parameters = {
-		reduced_vassal_religion_discontent			# S7 calm vassals while converting
-		tenet_adaptive_study_rite_bonus
 		warmonger
 		conquest_cb_enabled
 		invasion_cb_enabled
 		sanctioned_assassinations
 		killing_bestows_heads						# S9 kill -> head
 		decapitation_steals_prestige_as_piety		# +S9 head -> piety (heads were worthless without this)
-		clergy_can_fight
-		cheaper_holy_wars_active					# +holy-war loop: cheap to declare...
 		bonus_holy_war_piety_active					# +...rich to win
 	}
+	traits = {
+		virtues = {
+			brave = { weight = 40 scale = 1 }
+		}
+		sins = {
+			craven = { weight = 40 scale = 1 }
+		}
+	}
+
 
 	personal_tenet_parameters = {
 		killing_bestows_heads
@@ -529,7 +563,7 @@ tenet_nars_crusade = {
 	}
 
 	character_modifier = {
-		prowess_per_piety_level = 2
+		prowess_per_piety_level = 1
 		ai_war_chance = 0.3
 		ai_war_cooldown = -0.15
 		accolade_glory_gain_mult = 0.15
@@ -586,11 +620,20 @@ tenet_nars_deviance = {
 		tenet_carnal_exaltation_sensual_seduction
 		no_unfaithfulness_penalty_active
 		tenet_polyamory_romance_seduction_scheme_bonus
-		sanctify_artifacts_debauched
-		tenet_carnal_exaltation_clergy_no_continence	# +
+	}
+	traits = {
+		virtues = {
+			lifestyle_reveler = { weight = 20 scale = 1 }
+			lustful = { weight = 20 scale = 1 }
+		}
+		sins = {
+			shy = { weight = 20 scale = 1 }
+			chaste = { weight = 20 scale = 1 }
+		}
 	}
 
-	divergence_multiplier = 0.95
+
+	divergence_multiplier = 0.30
 
 	character_modifier = {
 		max_seduce_schemes_add = 2
@@ -599,12 +642,9 @@ tenet_nars_deviance = {
 
 	personal_tenet_parameters = {
 		tenet_filial_piety_child_gold_request
-		tenet_filial_piety_education_completion_reward
 		spiritual_fulfillment_from_childbirth_personal_active	# +S10
 		stress_loss_from_childbirth_personal_active				# +S10
 		tenet_be_fruitful_and_multiply_fruitful_upbringing		# +
-		tenet_carnal_exaltation_seduction_fulfillment
-		tenet_carnal_exaltation_commission_artifacts_debauched
 		tenet_polyamory_romance_seduction_fulfillment	# +
 		tenet_polyamory_new_beloved						# +
 	}

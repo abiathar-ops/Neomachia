@@ -1,14 +1,12 @@
-﻿
-nars_special = {
+﻿is_nars_faith = {
 	category = special
-
+	
 	is_available_on_create = {
 		religion_tag = nars_religion
 	}
 }
 
-
-nars_special_2 = {
+nars_alignment = {
 	category = special
 
 	is_available_on_create = {

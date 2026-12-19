@@ -22,8 +22,7 @@ nars_construction.0001 = {
                 scope:construction_site = {
                     remove_county_modifier = nars_construction_modifier
                     title_province = {
-                        remove_district_type = constructing_cranes_district
-                        add_special_district = aretaic_school_district
+                        add_special_district = akademeia_district
                     }
                 }
             }
@@ -58,8 +57,7 @@ nars_construction.0002 = {
                 scope:construction_site = {
                     remove_county_modifier = nars_construction_modifier
                     title_province = {
-                        remove_district_type = constructing_cranes_district
-                        add_special_district = brothel_complex_district
+                        add_special_district = hedoneion_district
                     }
                 }
             }

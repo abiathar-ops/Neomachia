@@ -79,21 +79,37 @@
   tenet_nars_deviance_no_actor:0 "Hieródouloi"
   tenet_nars_deviance_desc:0 "Shrouded in taboo, these holy courtesans prove the gods speak clearly through passion.\n\n[Glossary('Polemos Pantōn Patēr, Ē Tān Ē Epi Tās.', 'NARS_2_RITE_GLOSS')]"
 
- nars_special_name: "Hegemons of Old"
- nars_special_2_name: "Scholars of Yore"
+ nars_special_1_name: "Hegemons of Old"
+ nars_special_2_name: "Sacred Schools"
+ nars_special_3_name: "Adept Warriors"
 
- nars_special_doctrine_name: "Hēgemon tou Pálai"
- nars_special_doctrine_no_actor: "Hegemons of Old"
- nars_special_doctrine_descriptive_name: "$nars_special_doctrine_name$"
- nars_special_doctrine_desc:  "We are heirs to an antiquate glory, once-forgotten now risen—the true hegemons of the world."
+ special_doctrine_is_nars_faith_name: "Hegemons of Old"
+ special_doctrine_is_nars_faith_historical_glossary: "[Glossary('Hēgemon tou Pálai','special_doctrine_is_nars_faith_historical_desc')]"
+ special_doctrine_is_nars_faith_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
+ special_doctrine_is_nars_faith_no_actor: "Hegemons of Old"
+ special_doctrine_is_nars_faith_descriptive_name: "$special_doctrine_is_nars_faith_name$"
+ special_doctrine_is_nars_faith_desc:  "Heirs to an antiquate glory—the true hegemons of the world."
+ is_nars_faith_name: "$game_concept_selino$ [rite|E]"
+ nars_alignment_name: "$game_concept_selino$ Alignment"
 
- nars_special_doctrine_2_name: "Philopolitēs"
- nars_special_doctrine_2_no_actor: "Scholar of Yore"
+ nars_special_doctrine_2_name: "Sacred Schools"
+ nars_special_doctrine_2_historical_glossary: "[Glossary('Skholē Hierá','nars_special_doctrine_2_historical_desc')]"
+ nars_special_doctrine_2_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
+ nars_special_doctrine_2_no_actor: "Sacred Schools"
  nars_special_doctrine_2_descriptive_name: "$nars_special_doctrine_2_name$"
- nars_special_doctrine_2_desc:  "We are scholars of a bygone era, witness to the long history—ageless scions of yore."
+ nars_special_doctrine_2_desc:  "Scholars of a bygone era, witness to the long history; \nFollowers of $Alnars$—ageless scions of forgotten yore."
 
+ nars_special_doctrine_3_name: "Adept Combatants"
+ nars_special_doctrine_3_historical_glossary: "[Glossary('Eupolemistēs','nars_special_doctrine_3_historical_desc')]"
+ nars_special_doctrine_3_historical_desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TODO placeholder
+ nars_special_doctrine_3_no_actor: "Adept Combatants"
+ nars_special_doctrine_3_descriptive_name: "$nars_special_doctrine_3_name$"
+ nars_special_doctrine_3_desc: "Descendants of antiquity, purveyors of blood; \nSlaves to $Enuo$—rebirthed gladiators of strife."
+
+ doctrine_parameter_enable_narsokratia:1 "Unlocks the #v $decision_narsokratia$#! [decision|E]"
  doctrine_parameter_enable_produce_amphora:1 "Unlocks the #v $decision_produce_amphora$#! [decision|E]"
  doctrine_parameter_enable_piously_devote:0 "Unlocks the #v $decision_piously_devote$#! [decision|E]"
  doctrine_parameter_enable_selian_duchy_conversion:0 "Unlocks the #V Enforce $game_concept_selino$#! [decision|E] per #color_green 25#! years"
  narsokratia_must_be_faithfully_restored_global_not:0 "[narsokratia|E] must be faithfully restored"
  doctrine_parameter_enable_patron_hero:0 "Unlocks the #v $decision_patron_hero$#! [decision|E]"
+ doctrine_parameter_enable_sword_dance:0 "Unlocks the #v Perform a Sword Dance#! [decision|E]"

@@ -55,6 +55,13 @@
  nars_religious.1002.a.flavor:0 "I listen in hopes of understanding."
  nars_religious.1002.b: "I #emp might#! need to take some notes."
  nars_religious.1002.b.flavor:0 "Don't ask me what it means. I don't know!"
+
+ nars_religious.1005.t:0 "Lorem Ipsum"  # TBA
+ nars_religious.1005.desc:0 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n\nUt enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."  # TBA
+ nars_religious.1005.a:0 "Duis aute irure dolor."  # TBA
+ nars_religious.1005.a.flavor:0 "Excepteur sint occaecat cupidatat non proident."  # TBA
+ nars_religious.1005.b:0 "Sunt in culpa qui officia deserunt."  # TBA
+ nars_religious.1005.b.flavor:0 "Mollit anim id est laborum."  # TBA
  
  nars_religious.1003.t: "Hépou Theôi"
  nars_religious.1003.desc: "Standing inside the temple as I stare at an altar. I close my eyes as I drift in contemplation. The world around is but a living tapestry. The hammer striking the anvil. The scholar unrolling parchment. The soil beneath the plow. All of it is the divine aspects of the [politeion|E] and their respective aspects.\n\nTo wield a blade, to draft a law, to sail the tide, or even to pour a cup of wine is not merely a banal action—it is an effort to embody an aspect. Every emotion and every grain of earth is an avatar of a sacred force from above, from the various gods. \n\nWe do not merely live beneath the gods; in everything we choose to be, we channel divines into the realm of men.\n\n#flavor "There are some that say the soul is diffused throughout the whole universe, which is why Thales believed that all things are full of gods." - $alnars_anduril$#!"
@@ -86,9 +93,8 @@
  nars_religious.3030.c:0 "I turn my back on her sermon and keep my coin."
  nars_religious.3030.c.flavor:0 "Words are cheap, and my gold stays where it belongs."
 
- # --- Patron Hero oath ---
  nars_patron_hero_chosen.t: "An Ordinance of Old"
- nars_patron_hero_chosen.desc_alnars: "The writs are witnessed and the oath is spoken: I bind my life to [alnars|E], and will be measured against what he built rather than what he was given.\n\n[GetModifier('nars_patron_hero_alnars').GetDescWithBulletPointEffects]"
- nars_patron_hero_chosen.desc_eumelos: "The writs are witnessed and the oath is spoken: I bind my life to [eumelos|E], and will keep the roads, the stores and the peace as he kept them.\n\n[GetModifier('nars_patron_hero_eumelos').GetDescWithBulletPointEffects]"
- nars_patron_hero_chosen.desc_orkheus: "The writs are witnessed and the oath is spoken: I bind my life to [orkheus|E], and will learn what he learned of patience and of quiet work.\n\n[GetModifier('nars_patron_hero_orkheus').GetDescWithBulletPointEffects]"
- nars_patron_hero_chosen.desc_stelanos: "The writs are witnessed and the oath is spoken: I bind my life to [stelanos|E], and will be found where he was always found, at the front of it.\n\n[GetModifier('nars_patron_hero_stelanos').GetDescWithBulletPointEffects]"
+ nars_patron_hero_chosen.desc_alnars: "[ROOT.Char.GetNameNoTooltip] now holds [alnars|E] as a Patron Hero!"
+ nars_patron_hero_chosen.desc_eumelos: "[ROOT.Char.GetNameNoTooltip] now holds [eumelos|E] as a Patron Hero!"
+ nars_patron_hero_chosen.desc_orkheus: "[ROOT.Char.GetNameNoTooltip] now holds [orkheus|E] as a Patron Hero!"
+ nars_patron_hero_chosen.desc_stelanos: "[ROOT.Char.GetNameNoTooltip] now holds [stelanos|E] as a Patron Hero!"

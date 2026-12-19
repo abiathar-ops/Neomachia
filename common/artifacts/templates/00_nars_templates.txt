@@ -100,9 +100,6 @@ ilyanil_template = {
 	unique = yes
 }
 
-
-# Holy relics of the Politeion: modelled on narsil_template / ilyanil_template. Not reforgeable, so reforging cannot strip the relic modifiers.
-
 aidokyne_template = {
 	can_equip = {
 		always = yes

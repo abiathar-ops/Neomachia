@@ -14,8 +14,9 @@
 
 	doctrines = {
     	special_doctrine_meat_forbidden_temples
-    	doctrine_alcohol_forbidden
+    	special_doctrine_alcohol_forbidden
 		doctrine_usury_forbidden
+		nars_special_doctrine_2
     }
 
 	cultures = { selian }
@@ -39,6 +40,7 @@ nars_2_rite = {
     	doctrine_diet_unrestricted
     	doctrine_alcohol_permitted
 		doctrine_usury_accepted
+		nars_special_doctrine_3
     }
 
 	cultures = { selian }

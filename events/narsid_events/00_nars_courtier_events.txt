@@ -97,11 +97,11 @@ nars_courtiers.9000 = {
                     scholar = {}
                     lifestyle_poet = {}
                 }
-                learning = { 10 20 }
-                intrigue = { 10 20 }
-                stewardship = { 10 20 }
-                martial = { 10 20 }
-                prowess = { 10 30 }
+                learning = { 10 15 }
+                intrigue = { 7 15 }
+                stewardship = { 7 15 }
+                martial = { 10 15 }
+                prowess = { 10 20 }
                 gender_female_chance = 50
                 after_creation = {
                     add_trait = nars_naturalis
@@ -201,12 +201,12 @@ nars_courtiers.0011 = {
                     lifestyle_poet = {}
                 }
                 
-                learning = { 25 45 }
-                intrigue = { 25 45 }
-                stewardship = { 25 45 }
-                diplomacy = { 25 45 }
-                martial = { 25 45 }
-                prowess = { 35 50 }
+                learning = { 20 45 }
+                intrigue = { 15 30 }
+                stewardship = { 15 30 }
+                diplomacy = { 15 30 }
+                martial = { 20 45 }
+                prowess = { 20 45 }
                 
                 save_scope_as = pugilist
                 after_creation = {
@@ -283,13 +283,13 @@ nars_courtiers.0011 = {
                     lifestyle_poet = {}
                 }
                 
-                learning = { 25 45 }
-                intrigue = { 25 45 }
-                stewardship = { 25 45 }
-                diplomacy = { 25 45 }
-                martial = { 25 45 }
-                prowess = { 35 50 }
-                
+                learning = { 20 45 }
+                intrigue = { 15 30 }
+                stewardship = { 15 30 }
+                diplomacy = { 15 30 }
+                martial = { 20 45 }
+                prowess = { 20 45 }
+
                 save_scope_as = savant
                 after_creation = {
                     add_trait = nars_naturalis
@@ -391,8 +391,6 @@ nars_courtiers.0011 = {
 	}
 }
 
-# Invite Selino - one arrival per firing, then re-sends itself until the countdown runs out.
-# Shaped after vanilla's minor_decisions.0001 (the invite_knights arrival event).
 nars_courtiers.0001 = {
 	hidden = yes
 
@@ -401,10 +399,8 @@ nars_courtiers.0001 = {
 	}
 
 	immediate = {
-		# Pool lookup, fallback creation, add to court and the arrival toast.
 		recruit_nars_add_courtier_effect = yes
 
-		# Rare extras. Small by design; see 00_nars_muster_values.txt.
 		random = {
 			chance = nars_muster_pansofos_chance_value
 			trigger_event = {

@@ -1,28 +1,22 @@
-﻿aretaic_school_district = {
-	primary_building = aretaic_school_01
+﻿akademeia_district = {
+	primary_building = akademeia_01
 
 	background = {
-		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
+		reference = "gfx/interface/illustrations/event_scenes/nars_temple.dds"
 	}
 
 	type = special
 }
 
-brothel_complex_district = {
-	primary_building = brothel_complex_01
+hedoneion_district = {
+	primary_building = hedoneion_01
 
 	background = {
 		reference = "gfx/interface/illustrations/event_scenes/nars_brothel.dds"
 	}
 
-	type = special
-}
-
-constructing_cranes_district = {
-	primary_building = constructing_cranes_01
-
-	background = {
-		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
+	buildings = { #TBA add buildings to this list as they are added to the mod
+		nars_foundries_01
 	}
 
 	type = special
@@ -32,7 +26,7 @@ akropolis_district = {
 	primary_building = akropolis_duchy_01
 
 	background = {
-		reference = "gfx/interface/illustrations/event_scenes/nars_war.dds"
+		reference = "gfx/interface/illustrations/event_scenes/nars_temple.dds"
 	}
 
 	type = duchy_capital

@@ -1,32 +1,4 @@
-﻿constructing_cranes_01 = {
-	construction_time = 0
-	
-	can_construct_potential = {
-		building_requirement_tribal = no
-		building_university_requirement = yes
-	}
-	
-	can_construct = {
-	}
-
-	trade_good_need = {
-		trade_good = trade_good_stone
-		amount = basic_resource_need
-
-		modifiers = {
-			province_modifier = {
-				monthly_urban_tax_mult = normal_building_tax_tier_1
-				province_size_baseline_add = province_size_tier_1
-			}
-		}
-	}
-
-	type_icon = "icon_quarry.dds"
-
-	cost_gold = 0 # Paid for by the decision
-}
-
-aretaic_school_01 = {
+﻿akademeia_01 = {
 	construction_time = slow_construction_time
 	
 	effect_desc = {
@@ -42,21 +14,19 @@ aretaic_school_01 = {
 	can_construct = {
 	}
 
-	type_icon = "icon_citadel.dds"
+	type_icon = "icon_mouseion.dds"
 
 	character_modifier = {
 		monthly_dynasty_prestige = 0.2
-		same_culture_opinion = 20
 		monthly_lifestyle_xp_gain_mult = 0.2
 		cultural_head_fascination_mult = 0.2
-		learning_per_prestige_level = 2
 	}
 
 	county_modifier = {
-		civic_tax_mult = 0.2
-		control_baseline_add = 10
-		prosperity_growth_factor = 0.2
-		popular_opinion_add = 20
+		civic_tax_mult = 0.25
+		control_baseline_add = 15
+		prosperity_growth_factor = 0.25
+		popular_opinion_add = 25
 	}
 
 	province_modifier = {
@@ -83,32 +53,53 @@ aretaic_school_01 = {
 		popular_opinion_add = roman_law_university_popular_opinion_value
 	}
 	market_modifier = {
-		trade_good_medicaments_sell_price_mult = special_building_need_sell_price
 		trade_good_dyes_sell_price_mult = special_building_need_sell_price
-		trade_good_hemp_sell_price_mult = special_building_need_sell_price
-		trade_good_books_paper_buy_price_mult = special_building_production_buy_price
+		trade_good_spices_sell_price_mult = special_building_need_sell_price
+		trade_good_alum_sell_price_mult = special_building_need_sell_price
+		trade_good_medicaments_buy_price_mult = special_building_production_buy_price
+		trade_good_incense_buy_price_mult = special_building_production_buy_price
 	}
 
 	trade_good_need = {
-		trade_good = trade_good_medicaments
+		trade_good = trade_good_dyes
+		amount = special_building_need_amount
+
+		modifiers = {
+			province_modifier = {
+				monthly_civic_tax = special_building_need_tax
+				control_baseline_add = special_building_need_control
+			}
+			county_modifier = {
+				popular_opinion_add = special_building_need_popular_opinion
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_alum
 		amount = special_building_need_amount
 		can_be_filled_multiple_times = 5
 
 		modifiers = {
 			province_modifier = {
 				province_size_baseline_add = 10
+				trade_good_medicaments_production_add = 25
+			}
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_medium
 			}
 		}
 	}
 
 	trade_good_need = {
-		trade_good = trade_good_books_paper
+		trade_good = trade_good_spices
 		amount = special_building_need_amount
 		can_be_filled_multiple_times = 5
 
 		modifiers = {
 			province_modifier = {
-				control_baseline_add = special_building_need_control
+				province_size_baseline_add = 10
+				trade_good_incense_production_add = 25
 			}
 			county_modifier = {
 				prosperity_growth_factor = special_building_need_prosperity_medium
@@ -123,12 +114,12 @@ aretaic_school_01 = {
 	flag = holy_building
 }
 
-brothel_complex_01 = {
+hedoneion_01 = {
 	construction_time = slow_construction_time
 
 	effect_desc = {
 		desc = unlocks_building_desc
-		desc = brothel_complex_01_tt
+		desc = hedoneion_01_tt
 	}
 
 	can_construct_potential = {
@@ -141,18 +132,54 @@ brothel_complex_01 = {
 	cost_gold = 0
 
 	character_modifier = {
-		monthly_income = excellent_building_tax_tier_4
-		stress_gain_mult = -0.205
+		stress_gain_mult = -0.125
 		intrigue_per_prestige_level = 2
 		owned_legend_spread_mult = 0.205
 	}
 
 	county_modifier = {
-		popular_opinion_add = 10
-		levy_size = 0.1
+		urban_tax_mult = 0.25
+		popular_opinion_add = 40
 	}
 
-	type_icon = "icon_inn.dds"
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_urban_tax = special_building_need_tax
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_medicaments
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				province_size_baseline_add = 12
+				monthly_urban_tax = special_building_need_tax
+			}
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_small
+			}
+		}
+	}
+
+	trade_good_need = {
+		trade_good = trade_good_wine
+		amount = special_building_need_amount
+		can_be_filled_multiple_times = 5
+
+		modifiers = {
+			province_modifier = {
+				province_size_baseline_add = 12
+				monthly_urban_tax = special_building_need_tax
+			}
+			county_modifier = {
+				prosperity_growth_factor = special_building_need_prosperity_small
+			}
+		}
+	}
+
+	type_icon = "icon_mouseion.dds"
 
 	show_disabled = yes
 

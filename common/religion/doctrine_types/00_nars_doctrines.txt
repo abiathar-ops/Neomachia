@@ -14,44 +14,45 @@
 	}
 }
 
-nars_special_doctrine = {
-	doctrine_group_type = nars_special
+special_doctrine_is_nars_faith = {
+	doctrine_group_type = is_nars_faith
 	icon = "doctrine_nars_hegemon"
+	index = 0
 
-	name = {
+	name = special_doctrine_is_nars_faith_name
+
+	# The Greek form rides in the glossary, the way the tenets carry theirs.
+	historical_glossary = {
 		first_valid = {
-			triggered_desc = {
-				desc = nars_special_doctrine_name
-			}
-			desc = nars_special_doctrine_no_actor
+			desc = special_doctrine_is_nars_faith_historical_glossary
 		}
 	}
 
-	piety_cost = {
-		value = faith_doctrine_cost_low
-	}
-
 	parameters = {
-		divine_destiny_holy_war_cost_reduction
-		enable_patron_hero
+		enable_narsokratia
 	}
 
-	faith_character_modifier = {
-		prowess_per_piety_level = 1
-		different_faith_opinion = -5
+	traits = {
+		virtues = {
+			nars_hegemon = { weight = 60 scale = 1 }
+		}
+	}
+
+	character_modifier = {
+		control_baseline_add = 15
 	}
 }
 
 nars_special_doctrine_2 = {
-	doctrine_group_type = nars_special_2
+	doctrine_group_type = nars_alignment
 	icon = "special_doctrine_teachings_of_moses"
+	index = 1
+	name = nars_special_doctrine_2_name
 
-	name = {
+	# The Greek form rides in the glossary, the way the tenets carry theirs.
+	historical_glossary = {
 		first_valid = {
-			triggered_desc = {
-				desc = nars_special_doctrine_2_name
-			}
-			desc = nars_special_doctrine_2_no_actor
+			desc = nars_special_doctrine_2_historical_glossary
 		}
 	}
 
@@ -60,14 +61,34 @@ nars_special_doctrine_2 = {
 	}
 
 	parameters = {
-		has_clerical_electors
-	}
-
-	county_modifier_scaled = {
-		scale = holy_site_total_artifact_rarity
-		prosperity_growth_factor = 0.005
-		build_speed = -0.01
+		enable_patron_hero
+		enable_piously_devote
 	}
 
 	character_modifier = { learning_per_piety_level = 1 }
+}
+
+nars_special_doctrine_3 = {
+	doctrine_group_type = nars_alignment
+	icon = "special_doctrine_teachings_of_moses"
+	index = 1
+	name = nars_special_doctrine_3_name
+
+	# The Greek form rides in the glossary, the way the tenets carry theirs.
+	historical_glossary = {
+		first_valid = {
+			desc = nars_special_doctrine_3_historical_glossary
+		}
+	}
+
+	parameters = {
+		enable_sword_dance
+		clergy_can_fight
+		# add misc parameters
+	}
+
+	character_modifier = { 
+		advantage_against_coreligionists = 5
+		prowess_per_piety_level = 1 
+	}
 }

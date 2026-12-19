@@ -32,6 +32,7 @@ piously_devote_scheme_success = {
 
         5 = nars_religious.1001 # Become a Poet, XP, Diplomacy Skill
         5 = nars_religious.1002 # Gain Mystic, XP, Learning Skill
+        5 = nars_religious.1005 # Gain Scholar, XP, Learning Skill
         15 = nars_religious.1003 # Gain Piety (Massive piety if zealous)
 
         15 = nars_religious.3001 # Shared: Seduce an Oracle?

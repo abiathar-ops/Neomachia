@@ -226,8 +226,8 @@
 			accessory = {
 				mode = add
 				gene = headgear
-				template = mpo_mongol_nobility
-				accessory = f_headgear_sec_mpo_mongol_nob_01
+				template = no_headgear
+				accessory = empty
 			}
 			accessory = {
 				mode = add

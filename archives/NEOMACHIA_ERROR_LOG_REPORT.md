@@ -40,7 +40,7 @@ Line 20 does `remove_building = constructing_cranes_01`, which removes the **bui
 
 Fix options, in order of preference:
 
-1. Drop the cranes district entirely. Have the decision call `add_special_district_slot = aretaic_school_district` so the slot opens and the school is constructed into it — this is also exactly what the decision tooltip already promises ("a slot will be added … will be available to be constructed").
+1. Drop the cranes district entirely. Have the decision call `add_special_district_slot = akademeia_district` so the slot opens and the school is constructed into it — this is also exactly what the decision tooltip already promises ("a slot will be added … will be available to be constructed").
 2. Keep the cranes, but free the slot before the swap. `remove_building` alone does not do it.
 3. Move to the Great Project framework (see the companion plan document).
 
@@ -141,7 +141,7 @@ Set but never used: `haao_made_an_amphora`, `narsil_scheme_intensity_chosen`, `m
 ## 7. One false alarm
 
 ```
-[22:22:38] Assertion failed: Attempting to create the entry 'aretaic_school_district'
+[22:22:38] Assertion failed: Attempting to create the entry 'akademeia_district'
            but the database is locked from further editing!
 ```
 

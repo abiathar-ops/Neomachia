@@ -2,23 +2,23 @@
  establish_nars_building_no_barony_tt: "You or one of your [direct_vassals|E] in your [realm|E] must currently hold a [barony|E] that does not, at this time, already have a [special_district|E] slot"
 
  decision_establish_archive: "Establish Akademeia"
- decision_establish_archive_desc: "The $game_concept_selians$ possess a tradition that espouses learning, and yet it's now undeniable that our time in exile has left gaps in our knowledge. I shall expend riches to establish an innovating #v [GetBuildingType('aretaic_school_01').GetName]#! for [education|E].\n\n#flavor "The roots of learning are bitter, but the fruit is sweet." - $alnars_anduril$#!"
+ decision_establish_archive_desc: "The $game_concept_selians$ possess a tradition that espouses learning, and yet it's now undeniable that our time in exile has left gaps in our knowledge. I shall expend riches to establish an innovating [GetBuildingType('akademeia_01').GetName] for [education|E].\n\n#flavor "The roots of learning are bitter, but the fruit is sweet." - $alnars_anduril$#!"
  decision_establish_archive_tooltip: "Found a university for the pursuit of [innovation|E]"
  decision_establish_archive_effect_tooltip: "A [special_district|E] slot will be added to a [barony|E] of one of your [barony|E] and the #V Aretaiké Scholí#! will be available to be constructed"
  decision_establish_archive_confirm: "Select a Barony!"
- pick_aretaic_school_barony: "$decision_establish_archive$"
- pick_aretaic_school_barony_desc: "$decision_establish_archive_desc$"
- pick_aretaic_school_barony_confirm: "Clear the grounds!"
+ pick_akademeia_barony: "$decision_establish_archive$"
+ pick_akademeia_barony_desc: "$decision_establish_archive_desc$"
+ pick_akademeia_barony_confirm: "Clear the grounds!"
 
- decision_establish_brothel: "Open a Brothel-Complex"
- decision_establish_brothel_desc: "It is undeniable that ethnic $game_concept_selino$ are few in numbers. The way forward is clear, I will expend our riches to establish a building to raise and soon flourish our numbers. A #V [GetBuildingType('brothel_complex_01').GetName]#!, a complex fit to espouse certain necessary ideas. To divine, fecund [enuo|E], I dedicate this hard toil.\n\n#flavor "Muse, tell me the deeds of $game_concept_enuo$... who stirs up passion in the tribes of men, and the birds that fly in the air, and all the many creatures that dry land rears; she casts desire into their breasts, so that they all mate, two together, throughout the shadowy vales." - $alnars_anduril$#!"
+ decision_establish_brothel: "Construct the Hedonēion"
+ decision_establish_brothel_desc: "It is undeniable that ethnic $game_concept_selino$ are few in numbers. The way forward is clear, I will expend our riches to establish a building to raise and soon flourish our numbers. A [GetBuildingType('hedoneion_01').GetName], a complex fit to espouse certain necessary ideas. To divine, fecund [enuo|E], I dedicate this noblest of toil.\n\n#flavor "Muse, tell me the deeds of $game_concept_enuo$... who stirs up passion in the tribes of men, and the birds that fly in the air, and all the many creatures that dry land rears; she casts desire into their breasts, so that they all mate, two together, throughout the shadowy vales." - $alnars_anduril$#!"
  decision_establish_brothel_tooltip: "Found a [building|E] dedicated to the pursuit of [fertility|E]"
  decision_establish_brothel_effect_tooltip: "A [special_district|E] slot will be added to one of your [barony|E] and the #V Hedonēion#! will be available to be constructed"
  decision_establish_brothel_confirm: "Select a Barony!"
  pick_brothel_barony: "$decision_establish_brothel$"
  pick_brothel_barony_desc: "$decision_establish_brothel_desc$"
  pick_brothel_barony_confirm: "Clear the grounds!"
- establish_brothel_realm_limit_tt:0 "There are more than #v 3#! [GetBuildingType('brothel_complex_01').GetNameNoTooltip] in your realm"
+ establish_brothel_realm_limit_tt:0 "There are more than #v 3#! [GetBuildingType('hedoneion_01').GetNameNoTooltip] in your realm"
 
  pick_special_building_barony_custom_tt: "You will now choose a held [barony|E] for your [special_district|E]\n#weak It must be the capital of its [county|E], not be [leased|E], and not already have a [special_district|E] Slot#!"
 
@@ -37,9 +37,9 @@
 
  decision_piously_devote: "Cultivate Eusebeia"
  decision_piously_devote_desc: "Gods are known to be fickle. It's a sacred necessity to devote in [Glossary( 'Eusebeia', 'EUSEBEIA_GLOSS' )] as an appeasement for, after all, they watch our every step in this world.\n\n#flavor "Nor did I think edicts that we, mere mortals, could override the gods, the great unwritten, unshakable traditions. They are alive, not just today or yesterday: they live forever, from the first of time." - $alnars_anduril$"
- decision_piously_devote_tooltip: "It is mayhaps time for [GetScheme('piously_devote_scheme').GetTypeName].\n\nAnticipated Rewards:\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [learning_i|E][learning|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [diplomacy_i|E][diplomacy|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [piety_i] [piety|E]\n\nDrawbacks:\n$EFFECT_LIST_BULLET$ May gain [stress_i][stress|E] and lose [gold_i][gold|E]"
+ decision_piously_devote_tooltip: "It is mayhaps time for [GetScheme('piously_devote_scheme').GetTypeName].\n\nAnticipated Rewards:\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_scholar').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [learning_i|E][learning|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [diplomacy_i|E][diplomacy|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [piety_i] [piety|E]\n\nDrawbacks:\n$EFFECT_LIST_BULLET$ May gain [stress_i][stress|E] and lose [gold_i][gold|E]"
  decision_piously_devote_confirm: "Know Thyself"
- decision_piously_devote_tt: "You start a [GetScheme('piously_devote_scheme').GetTypeName] [scheme|E] targeting yourself indefinitely:\n\nAnticipated Rewards:\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [learning_i|E][learning|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [diplomacy_i|E][diplomacy|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [piety_i] [piety|E]\n\nDrawbacks:\n$EFFECT_LIST_BULLET$ May gain [stress_i][stress|E] and lose [gold_i][gold|E]"
+ decision_piously_devote_tt: "You start a [GetScheme('piously_devote_scheme').GetTypeName] [scheme|E] targeting yourself indefinitely:\n\nAnticipated Rewards:\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_scholar').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_mystic').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [GetTrait('lifestyle_poet').GetName( GetNullCharacter )] [trait|E] / [trait_level_track_xp|E]\n$EFFECT_LIST_BULLET$ [learning_i|E][learning|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [diplomacy_i|E][diplomacy|E] [skill|E] #weak (up to 15)#!\n$EFFECT_LIST_BULLET$ [piety_i] [piety|E]\n\nDrawbacks:\n$EFFECT_LIST_BULLET$ May gain [stress_i][stress|E] and lose [gold_i][gold|E]"
  decision_piously_devote_req_tt: "You are already performing a [GetScheme('piously_devote_scheme').GetTypeName] [scheme|E]"
  piously_devote_decision_cooldown_tt: "$decision_piously_devote$ is on cooldown for [GetGameTimeDifferenceForDiffDays( THIS.VarRemaining( 'piously_devote_decision_cooldown_flag' ))]"
 

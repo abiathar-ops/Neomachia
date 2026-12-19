@@ -617,7 +617,7 @@
 		Zopourina Zopouro Zopyra_2 Zopyris_2 Zosarion Zosima_2 Zosime_2 Zoso
 	}
 
-	dynasty_of_location_prefix = "dynnp_of"
+	dynasty_of_location_prefix = "dynnp_ton"
 
 	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
 	pat_grf_name_chance = 30

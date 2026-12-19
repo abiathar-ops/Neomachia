@@ -13,7 +13,7 @@
 	is_shown = {
 		is_selian = yes
 		highest_held_title_tier >= tier_kingdom
-		NOT = { exists = global_var:established_aretaic_school }
+		NOT = { exists = global_var:established_akademeia }
 		any_held_title = {
 			title_tier = barony
 			title_province = { has_special_district_slot = no }
@@ -39,7 +39,7 @@
 		custom_tooltip = decision_establish_archive_effect_tooltip
 		open_view_data = {
 			view = decision_detail
-			data = decision:pick_aretaic_school_barony
+			data = decision:pick_akademeia_barony
 			player = root
 		}
 	}
@@ -49,7 +49,7 @@
 	}
 }
 
-pick_aretaic_school_barony = {
+pick_akademeia_barony = {
 	is_shown = {
 		is_ai = no
 	}
@@ -66,7 +66,7 @@ pick_aretaic_school_barony = {
 		barony_valid = {
 			trigger_if = {
 				limit = { exists = this }
-				is_barony_valid_for_aretaic_school = {
+				is_barony_valid_for_akademeia = {
 					HOLDER = scope:ruler
 				}
 			}
@@ -76,7 +76,7 @@ pick_aretaic_school_barony = {
 	effect = {
 		custom_tooltip = pick_special_building_barony_custom_tt
 		set_global_variable = {
-			name = established_aretaic_school
+			name = established_akademeia
 			value = yes
 		}
 		trigger_event = {
@@ -93,13 +93,13 @@ pick_aretaic_school_barony = {
 					name = university
 					value = yes
 				}
-				add_special_district = aretaic_school_district
+				add_special_district = akademeia_district
 			}
-			scope:barony.county = {
-				add_county_modifier = {
-					modifier = nars_construction_modifier
-				}
-			}
+			# scope:barony.county = {
+			# 	add_county_modifier = {
+			# 		modifier = nars_construction_modifier
+			# 	}
+			# }
 		}
 	}
 	
@@ -121,13 +121,13 @@ decision_establish_brothel = {
 		is_selian = yes
 		highest_held_title_tier >= tier_kingdom
 		OR = {
-			exists = global_var:established_aretaic_school
+			exists = global_var:established_akademeia
 			is_ai = yes
 
 		}
 		any_held_title = {
 			tier = tier_barony
-			is_barony_valid_for_brothel_complex = {
+			is_barony_valid_for_hedoneion = {
 				HOLDER = root
 			}
 		}
@@ -140,7 +140,7 @@ decision_establish_brothel = {
 			text = establish_nars_building_no_barony_tt
 			any_held_county = {
 				any_in_de_jure_hierarchy = {
-					is_barony_valid_for_brothel_complex = {
+					is_barony_valid_for_hedoneion = {
 						HOLDER = root
 					}
 				}
@@ -157,7 +157,7 @@ decision_establish_brothel = {
 						OR = {
 							any_in_de_jure_hierarchy = {
 								title_province = {
-									has_building_or_higher = brothel_complex_01
+									has_building_or_higher = hedoneion_01
 								}
 							}
 							has_county_modifier = nars_construction_modifier
@@ -189,7 +189,7 @@ decision_establish_brothel = {
 		is_ruler = yes
 		any_held_county = {
 			any_in_de_jure_hierarchy = {
-                is_barony_valid_for_brothel_complex = {
+                is_barony_valid_for_hedoneion = {
 					HOLDER = root
 				}
 			}
@@ -203,7 +203,7 @@ decision_establish_brothel = {
 				OR = {
 					any_in_de_jure_hierarchy = {
 						title_province = {
-							has_building_or_higher = brothel_complex_01
+							has_building_or_higher = hedoneion_01
 						}
 					}
 					has_county_modifier = nars_construction_modifier
@@ -229,7 +229,7 @@ pick_brothel_barony = {
 		barony_valid = {
 			trigger_if = {
 				limit = { exists = this }
-				is_barony_valid_for_brothel_complex = {
+				is_barony_valid_for_hedoneion = {
 					HOLDER = scope:ruler
 				}
 			}
@@ -255,13 +255,13 @@ pick_brothel_barony = {
 		}
 		hidden_effect = {
 			scope:barony.title_province = {
-				add_special_district = aretaic_school_district
+				add_special_district = hedoneion_district
 			}
-			scope:barony.county = {
-				add_county_modifier = {
-					modifier = nars_construction_modifier
-				}
-			}
+			# scope:barony.county = {
+			# 	add_county_modifier = {
+			# 		modifier = nars_construction_modifier
+			# 	}
+			# }
 		}
 	}
 	
@@ -269,7 +269,7 @@ pick_brothel_barony = {
 		is_ruler = yes
 		any_held_county = {
 			any_in_de_jure_hierarchy = {
-                is_barony_valid_for_brothel_complex = {
+                is_barony_valid_for_hedoneion = {
 					HOLDER = root
 				}
 			}
@@ -283,7 +283,7 @@ pick_brothel_barony = {
 				OR = {
 					any_in_de_jure_hierarchy = {
 						title_province = {
-							has_building_or_higher = brothel_complex_01
+							has_building_or_higher = hedoneion_01
 						}
 					}
 					has_county_modifier = nars_construction_modifier

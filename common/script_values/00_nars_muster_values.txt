@@ -1,10 +1,5 @@
-﻿# Invite Selino - values.
-# The arrivals themselves are no longer rolled: the decision guarantees them the way
-# vanilla's invite_knights_decision does. These only scale the two rare extras.
+﻿nars_muster_total_waves_value = 3
 
-nars_muster_total_waves_value = 3
-
-# Scaling base, character scope. Not used for arrivals any more.
 nars_muster_chance_value = {
 	value = 30
 

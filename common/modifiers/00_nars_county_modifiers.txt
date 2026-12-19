@@ -1,5 +1,4 @@
 ﻿nars_construction_modifier = {
 	icon = economy_negative
-	agricultural_tax_mult = -0.25
-	artisan_tax_mult = -0.25
+	urban_tax_mult = -0.125
 }

@@ -1,6 +1,4 @@
-﻿### Witch Ritual Intent 
-
-revel_incarnalpleasure_intent = {
+﻿revel_incarnalpleasure_intent = {
 	icon = revel_incarnalpleasure_intent
 	
 	auto_complete = yes

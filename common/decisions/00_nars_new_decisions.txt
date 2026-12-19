@@ -23,7 +23,7 @@
 		is_selian = yes
 	}
 
-	is_valid = {
+	is_valid = { #TBA Verify that this is the correct trigger for the decision to be valid
 		trigger_if = {
 			limit = {
 				government_has_flag = government_is_nomadic
@@ -356,8 +356,6 @@ decision_narsokratia = {
 	cooldown = { months = 6 }
 
     is_shown = {
-        is_independent_ruler = yes
-		is_landed = yes
         is_ethnically_selian = yes
         is_selian = yes
         NOT = {
@@ -366,6 +364,7 @@ decision_narsokratia = {
 				target = flag:flag_decision_narsokratia
 			}
 		}
+		rite = { rite_has_parameter = enable_narsokratia }
     }
 
     is_valid = {
@@ -395,6 +394,7 @@ decision_narsokratia = {
         is_capable_adult = yes
         is_imprisoned = no
         OR = { is_archaic = yes is_selian = yes }
+		rite = { rite_has_parameter = enable_narsokratia }
     }
     
     cost = { prestige = 5000 }
